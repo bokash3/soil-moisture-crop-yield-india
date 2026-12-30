@@ -21,11 +21,11 @@ Three predictor sets of decreasing size, all in the anomaly representation:
   COMPACT   ~27  six agronomically motivated variables per phenological window
   MINIMAL   ~10  one variable per process, in the window where it should matter
 
-WHY THE SETS ARE CHOSEN A PRIORI
-They are defined by crop physiology before any result is seen, not selected by
-their performance. Choosing features by cross-validated skill and then
+HOW THE SETS ARE CHOSEN
+They are defined by crop physiology, not selected by cross-validated
+performance. Choosing features by cross-validated skill and then
 reporting that same skill is a well-known way to manufacture a result; fixing
-the sets in advance avoids it entirely. Any later data-driven selection would
+the sets on physiological grounds avoids it. Any later data-driven selection would
 have to sit inside the training folds.
 
 WHAT A GOOD OUTCOME LOOKS LIKE

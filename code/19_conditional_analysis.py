@@ -34,7 +34,7 @@ stored-moisture crop THAN FOR THE IRRIGATED ONE GROWN UNDER COMPARABLE
 CONDITIONS? That is a real test, and it can fail.
 
 STATED PLAINLY: WHAT IS STILL MISSING
-The pre-registered H2a is the continuous version - gain against irrigation
+H2a is the continuous version - gain against irrigation
 FRACTION, which varies within chickpea as well as between crops. Without the
 irrigation data the crop indicator is a binary proxy for it. This is weaker,
 and the paper must say so rather than present the proxy as the real thing.

@@ -23,7 +23,7 @@ That interpretation is checked before the variable is used, not assumed: if it
 does not track wheat area share and aridity in the expected directions, it is
 reported as a descriptor of cropping intensity and nothing more.
 
-The pre-registered H2a - skill gain against irrigation FRACTION - remains
+H2a - skill gain against irrigation FRACTION - remains
 untested. This is a related but weaker question, and the paper must say so.
 
 WHAT IS TESTED
@@ -313,7 +313,7 @@ if nsig >= 3 and (rf.beta < 0).all():
     print("     the mechanism, though not a substitute for irrigation statistics.")
 elif nsig == 0:
     print("  -> No relationship. Cropping intensity does not condition the gain,")
-    print("     and the pre-registered irrigation test remains genuinely open.")
+    print("     and the irrigation test remains genuinely open.")
 else:
     print("  -> Mixed. Report as suggestive and do not lean on it.")
 

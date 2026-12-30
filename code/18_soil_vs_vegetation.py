@@ -37,8 +37,8 @@ such, not buried.
 
 PARSIMONY
 Script 14 showed that skill under nested validation improves as the predictor
-set shrinks. The blocks here are small and fixed in advance from crop
-physiology, never chosen by their performance.
+set shrinks. The blocks here are small and defined from crop
+physiology, not chosen by cross-validated performance.
 
 Input   : data/processed/analysis_dataset_vi.csv
 Outputs : outputs/tables/T18_*.csv, outputs/figures/F18_*.png
@@ -73,7 +73,7 @@ N_SBLOCK, N_TBLOCK = 5, 4          # fewer temporal blocks: only 20 seasons
 MIN_TEST = 20
 DESIGNS = ["RANDOM", "LOYO", "NESTED"]
 
-# Blocks fixed in advance from crop physiology.
+# Blocks defined from crop physiology.
 CLIM = ["w3_repro_tmean_c", "w4_matur_heat_excess", "w2_veg_precip_mm",
         "season_precip_mm", "w3_repro_vpd_max_kpa", "season_srad_mj_day"]
 DEMAND = ["season_pet_mm", "season_water_deficit_mm"]

@@ -25,7 +25,7 @@ with those in `reference_tables`.
 
 | Path | Content |
 |---|---|
-| `code/01` to `code/30` | analysis scripts, numbered in the order they were written |
+| `code/01` to `code/31` | analysis scripts, numbered in the order they were written |
 | `run_all.py` | runs the offline scripts in the correct order |
 | `data/raw` | ICRISAT District Level Database export, 1990-2019 |
 | `data/interim/district_crosswalk_final.csv` | ICRISAT district to FAO GAUL 2015 code, 352 districts |
@@ -53,6 +53,7 @@ with those in `reference_tables`.
 | Table S2 (cross-validated product comparison) | 21 | T21b, T21c |
 | Section S8 (irrigation proxy) | 23 | T23a-T23c |
 | Sections 3.3, 3.7, 4.6 (RMSE, leave one state out, detrending alternatives, season resampling) | 30 | T30a-T30c |
+| Section 4.6 (season resampling, gradient boosting) | 31 | T31 |
 | Figs. 1 and 2; Figs. 3 to 6 and S1 | 28; 29 | - |
 
 Scripts 12, 18 and 19 are earlier versions of the analysis (climate-only

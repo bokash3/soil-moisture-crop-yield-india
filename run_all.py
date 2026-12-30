@@ -12,11 +12,11 @@ import time
 
 ROOT = Path(__file__).resolve().parent
 LOGS = ROOT / "outputs" / "logs"
-# 17 needs 11; 25 needs 17; 26, 27 and 30 need 25; 28 and 29 come last.
+# 17 needs 11; 25 needs 17; 26, 27, 30 and 31 need 25; 28 and 29 come last.
 PREPARE = ["01", "10", "11", "17", "25"]
-HEADLINE = PREPARE + ["26", "27", "30"]
+HEADLINE = PREPARE + ["26", "27", "30", "31"]
 FULL = PREPARE + ["02", "03", "04", "12", "13", "14", "15", "18", "19", "21",
-                  "22", "23", "26", "27", "30", "28", "29"]
+                  "22", "23", "26", "27", "30", "31", "28", "29"]
 
 steps = HEADLINE if "--headline" in sys.argv[1:] else FULL
 LOGS.mkdir(parents=True, exist_ok=True)
