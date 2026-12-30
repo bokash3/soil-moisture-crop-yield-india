@@ -1,0 +1,16 @@
+cff-version: 1.2.0
+message: "If you use this code or data, please cite this repository and the article."
+title: "Code and data for: Does soil moisture improve crop yield prediction beyond vegetation indices? Evidence from chickpea and wheat in 129 Indian districts"
+type: software
+version: "1.0.0"
+license: MIT
+authors:
+  - family-names: "Al-Sarfi"
+    given-names: "Abdulhafedh M."
+  - family-names: "Sable"
+    given-names: "Archana Harsing"
+  - family-names: "Al-Hejri"
+    given-names: "Aymen M."
+  - family-names: "Bokash"
+    given-names: "Mohammed"
+repository-code: "https://github.com/bokash3/soil-moisture-crop-yield-india"

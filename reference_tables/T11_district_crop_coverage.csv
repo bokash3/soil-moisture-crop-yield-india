@@ -1,0 +1,321 @@
+district_id,CHICKPEA,WHEAT,paired_seasons
+Andhra Pradesh | Anantapur,30,0,0
+Andhra Pradesh | Kadapa YSR,28,0,0
+Andhra Pradesh | Kurnool,30,0,0
+Andhra Pradesh | Prakasam,27,0,0
+Assam | Barpeta,0,28,0
+Bihar | Araria,0,30,0
+Bihar | Aurangabad,30,30,30
+Bihar | Banka,0,28,0
+Bihar | Begusarai,0,30,0
+Bihar | Bhabhua Kaimur,0,28,0
+Bihar | Bhagalpur,0,30,0
+Bihar | Bhojpur,0,30,0
+Bihar | Buxar,0,28,0
+Bihar | Champaran(East),0,30,0
+Bihar | Champaran(West),0,30,0
+Bihar | Darbhanga,0,30,0
+Bihar | Gaya,0,30,0
+Bihar | Gopalganj,0,30,0
+Bihar | Jamui,0,28,0
+Bihar | Jehanabad,0,30,0
+Bihar | Katihar,0,30,0
+Bihar | Khagaria,0,30,0
+Bihar | Kishanganj,0,30,0
+Bihar | Lakhisarai,0,24,0
+Bihar | Madhepura,0,30,0
+Bihar | Madhubani,0,30,0
+Bihar | Mungair,0,30,0
+Bihar | Muzaffarpur,0,30,0
+Bihar | Nalanda,0,30,0
+Bihar | Nawada,0,30,0
+Bihar | Patna,30,30,30
+Bihar | Purnea,0,30,0
+Bihar | Rohtas,0,30,0
+Bihar | Saharsa,0,30,0
+Bihar | Samastipur,0,30,0
+Bihar | Saran,0,30,0
+Bihar | Sheikapura,0,24,0
+Bihar | Sheohar,0,23,0
+Bihar | Sitamarhi,0,29,0
+Bihar | Siwan,0,30,0
+Bihar | Supaul,0,28,0
+Bihar | Vaishali,0,30,0
+Chhattisgarh | Bilaspur,0,28,0
+Chhattisgarh | Durg,30,29,29
+Chhattisgarh | Kawardha,22,0,0
+Chhattisgarh | Raipur,22,0,0
+Chhattisgarh | Rajnandgaon,27,29,27
+Chhattisgarh | Surguja,0,29,0
+Gujarat | Ahmedabad,28,30,28
+Gujarat | Amreli,0,28,0
+Gujarat | Banaskantha,0,30,0
+Gujarat | Bharuch,0,30,0
+Gujarat | Bhavnagar,0,28,0
+Gujarat | Gandhinagar,0,30,0
+Gujarat | Jamnagar,21,22,21
+Gujarat | Junagadh,22,30,22
+Gujarat | Kheda,0,30,0
+Gujarat | Kutch,0,30,0
+Gujarat | Mehsana,0,30,0
+Gujarat | Panchmahal,21,29,21
+Gujarat | Rajkot,0,29,0
+Gujarat | Sabarkantha,0,30,0
+Gujarat | Surat,0,24,0
+Gujarat | Surendranagar,25,30,25
+Gujarat | Vadodara,0,30,0
+Haryana | Ambala,0,30,0
+Haryana | Bhiwani,30,30,30
+Haryana | Faridabad,0,30,0
+Haryana | Fatehabad,0,23,0
+Haryana | Gurgaon,0,30,0
+Haryana | Hissar,29,30,29
+Haryana | Jhajjar,0,23,0
+Haryana | Jind,0,30,0
+Haryana | Kaithal,0,30,0
+Haryana | Karnal,0,30,0
+Haryana | Kurukshetra,0,30,0
+Haryana | Mahendragarh,28,30,28
+Haryana | Panchkula,0,25,0
+Haryana | Panipat,0,30,0
+Haryana | Rewari,0,30,0
+Haryana | Rohtak,0,30,0
+Haryana | Sirsa,25,30,25
+Haryana | Sonepat,0,30,0
+Haryana | Yamunanagar,0,30,0
+Himachal Pradesh | Bilashpur,0,30,0
+Himachal Pradesh | Chamba,0,30,0
+Himachal Pradesh | Hamirpur,0,30,0
+Himachal Pradesh | Kangra,0,30,0
+Himachal Pradesh | Kullu,0,30,0
+Himachal Pradesh | Mandi,0,30,0
+Himachal Pradesh | Shimla,0,30,0
+Himachal Pradesh | Sirmaur,0,30,0
+Himachal Pradesh | Solan,0,30,0
+Himachal Pradesh | Una,0,30,0
+Jharkhand | Palamau,0,24,0
+Karnataka | Bagalkote,22,21,21
+Karnataka | Belgaum,30,30,30
+Karnataka | Bellary,30,0,0
+Karnataka | Bidar,30,25,25
+Karnataka | Bijapur,30,29,29
+Karnataka | Dharwad,29,30,29
+Karnataka | Gadag,22,21,21
+Karnataka | Gulbarga,30,29,29
+Karnataka | Koppal,22,0,0
+Karnataka | Raichur,30,0,0
+Madhya Pradesh | Balaghat,28,30,28
+Madhya Pradesh | Barwani,0,21,0
+Madhya Pradesh | Betul,30,30,30
+Madhya Pradesh | Bhind,28,30,28
+Madhya Pradesh | Bhopal,29,30,29
+Madhya Pradesh | Chhatarpur,30,30,30
+Madhya Pradesh | Chhindwara,30,30,30
+Madhya Pradesh | Damoh,30,30,30
+Madhya Pradesh | Datia,29,30,29
+Madhya Pradesh | Dewas,30,30,30
+Madhya Pradesh | Dhar,30,30,30
+Madhya Pradesh | Dindori,21,21,21
+Madhya Pradesh | Guna,30,30,30
+Madhya Pradesh | Gwalior,30,30,30
+Madhya Pradesh | Harda,21,21,21
+Madhya Pradesh | Hoshangabad,30,30,30
+Madhya Pradesh | Indore,30,30,30
+Madhya Pradesh | Jabalpur,30,30,30
+Madhya Pradesh | Jhabua,29,29,29
+Madhya Pradesh | Katni,21,21,21
+Madhya Pradesh | Khandwa,30,30,30
+Madhya Pradesh | Khargone,28,30,28
+Madhya Pradesh | Mandla,25,30,25
+Madhya Pradesh | Mandsaur,30,30,30
+Madhya Pradesh | Morena,27,30,27
+Madhya Pradesh | Narsinghpur,30,30,30
+Madhya Pradesh | Neemuch,21,21,21
+Madhya Pradesh | Panna,30,30,30
+Madhya Pradesh | Raisen,30,30,30
+Madhya Pradesh | Rajgarh,30,30,30
+Madhya Pradesh | Ratlam,30,30,30
+Madhya Pradesh | Rewa,30,30,30
+Madhya Pradesh | Sagar,30,30,30
+Madhya Pradesh | Satna,30,30,30
+Madhya Pradesh | Sehore,30,30,30
+Madhya Pradesh | Seoni,30,30,30
+Madhya Pradesh | Shahdol,0,30,0
+Madhya Pradesh | Shajapur,30,30,30
+Madhya Pradesh | Sheopur Kalan,0,21,0
+Madhya Pradesh | Shivpuri,30,30,30
+Madhya Pradesh | Sidhi,30,30,30
+Madhya Pradesh | Tikamgarh,30,30,30
+Madhya Pradesh | Ujjain,30,30,30
+Madhya Pradesh | Umaria,0,21,0
+Madhya Pradesh | Vidisha,30,30,30
+Maharashtra | Ahmednagar,30,30,30
+Maharashtra | Akola,30,29,29
+Maharashtra | Amarawati,30,30,30
+Maharashtra | Aurangabad,30,30,30
+Maharashtra | Bhandara,25,30,25
+Maharashtra | Bid,30,30,30
+Maharashtra | Buldhana,30,30,30
+Maharashtra | Chandrapur,30,30,30
+Maharashtra | Dhule,30,30,30
+Maharashtra | Hingoli,21,21,21
+Maharashtra | Jalgaon,30,30,30
+Maharashtra | Jalna,30,29,29
+Maharashtra | Kolhapur,28,25,25
+Maharashtra | Latur,30,30,30
+Maharashtra | Nagpur,30,30,30
+Maharashtra | Nanded,30,30,30
+Maharashtra | Nandurbar,22,22,22
+Maharashtra | Nasik,30,30,30
+Maharashtra | Osmanabad,30,30,30
+Maharashtra | Parbhani,30,30,30
+Maharashtra | Pune,30,30,30
+Maharashtra | Sangli,30,30,30
+Maharashtra | Satara,30,30,30
+Maharashtra | Solapur,30,30,30
+Maharashtra | Wardha,30,30,30
+Maharashtra | Washim,22,21,21
+Maharashtra | Yeotmal,30,30,30
+Orissa | Kalahandi,29,0,0
+Punjab | Amritsar,0,30,0
+Punjab | Bhatinda,0,30,0
+Punjab | Faridkot,0,30,0
+Punjab | Fatehgarh Sahib,0,28,0
+Punjab | Ferozpur,0,30,0
+Punjab | Gurdaspur,0,30,0
+Punjab | Hoshiarpur,0,30,0
+Punjab | Jalandhar,0,30,0
+Punjab | Kapurthala,0,30,0
+Punjab | Ludhiana,0,30,0
+Punjab | Mansa,0,28,0
+Punjab | Moga,0,25,0
+Punjab | Patiala,0,30,0
+Punjab | Roopnagar,0,30,0
+Punjab | S.B.S Nagar,0,25,0
+Punjab | Sangrur,0,30,0
+Punjab | Shri Mukatsar Sahib,0,25,0
+Rajasthan | Ajmer,27,30,27
+Rajasthan | Alwar,30,30,30
+Rajasthan | Banswara,30,30,30
+Rajasthan | Baran,23,29,23
+Rajasthan | Barmer,0,30,0
+Rajasthan | Bharatpur,0,30,0
+Rajasthan | Bhilwara,28,30,28
+Rajasthan | Bikaner,30,30,30
+Rajasthan | Bundi,25,30,25
+Rajasthan | Chittorgarh,28,30,28
+Rajasthan | Churu,26,24,24
+Rajasthan | Dausa,27,29,27
+Rajasthan | Dholpur,0,30,0
+Rajasthan | Dungarpur,27,30,27
+Rajasthan | Ganganagar,30,30,30
+Rajasthan | Hanumangarh,26,26,26
+Rajasthan | Jaipur,30,30,30
+Rajasthan | Jaisalmer,0,24,0
+Rajasthan | Jalore,0,30,0
+Rajasthan | Jhalawar,30,30,30
+Rajasthan | Jhunjhunu,30,30,30
+Rajasthan | Jodhpur,0,30,0
+Rajasthan | Karoli,0,23,0
+Rajasthan | Kota,23,30,23
+Rajasthan | Nagaur,28,30,28
+Rajasthan | Pali,27,30,27
+Rajasthan | Rajsamand,0,26,0
+Rajasthan | Sikar,30,30,30
+Rajasthan | Sirohi,0,30,0
+Rajasthan | Swami Madhopur,28,30,28
+Rajasthan | Tonk,29,30,29
+Rajasthan | Udaipur,27,30,27
+Telangana | Medak,26,0,0
+Uttar Pradesh | Agra,0,30,0
+Uttar Pradesh | Aligarh,0,30,0
+Uttar Pradesh | Allahabad,30,30,30
+Uttar Pradesh | Ambedkar Nagar,0,24,0
+Uttar Pradesh | Amroha J.B.Fulenagar,0,23,0
+Uttar Pradesh | Auraiya,0,23,0
+Uttar Pradesh | Azamgarh,0,30,0
+Uttar Pradesh | Bagpat,0,23,0
+Uttar Pradesh | Bahraich,0,30,0
+Uttar Pradesh | Ballia,0,30,0
+Uttar Pradesh | Balrampur,0,23,0
+Uttar Pradesh | Banda,29,30,29
+Uttar Pradesh | Barabanki,0,30,0
+Uttar Pradesh | Bareilly,0,30,0
+Uttar Pradesh | Basti,0,30,0
+Uttar Pradesh | Bijnor,0,30,0
+Uttar Pradesh | Budaun,0,30,0
+Uttar Pradesh | Buland Shahar,0,30,0
+Uttar Pradesh | Chandauli,0,23,0
+Uttar Pradesh | Chitrakoot,23,23,23
+Uttar Pradesh | Deoria,0,30,0
+Uttar Pradesh | Etah,0,30,0
+Uttar Pradesh | Etawah,0,30,0
+Uttar Pradesh | Faizabad,0,30,0
+Uttar Pradesh | Farrukhabad,0,30,0
+Uttar Pradesh | Fatehpur,30,30,30
+Uttar Pradesh | Firozabad,0,30,0
+Uttar Pradesh | G.B.Nagar,0,23,0
+Uttar Pradesh | Ghaziabad,0,30,0
+Uttar Pradesh | Ghazipur,0,30,0
+Uttar Pradesh | Gonda,0,30,0
+Uttar Pradesh | Gorakhpur,0,30,0
+Uttar Pradesh | Hamirpur,30,30,30
+Uttar Pradesh | Hardoi,0,30,0
+Uttar Pradesh | Hathras,0,23,0
+Uttar Pradesh | Jalaun,30,30,30
+Uttar Pradesh | Jaunpur,24,30,24
+Uttar Pradesh | Jhansi,30,30,30
+Uttar Pradesh | Kannauj,0,23,0
+Uttar Pradesh | Kanpur Dehat,30,30,30
+Uttar Pradesh | Kanpur Nagar,23,30,23
+Uttar Pradesh | Kheri,0,30,0
+Uttar Pradesh | Kushambi,22,23,22
+Uttar Pradesh | Kushi Nagar Padrauna,0,25,0
+Uttar Pradesh | Lalitpur,29,30,29
+Uttar Pradesh | Lucknow,0,30,0
+Uttar Pradesh | Mahoba,24,23,23
+Uttar Pradesh | Mahrajgani,0,30,0
+Uttar Pradesh | Mainpuri,0,30,0
+Uttar Pradesh | Mathura,0,30,0
+Uttar Pradesh | Mau,0,30,0
+Uttar Pradesh | Meerut,0,30,0
+Uttar Pradesh | Mirzpur,30,30,30
+Uttar Pradesh | Moradabad,0,30,0
+Uttar Pradesh | Muzaffarnagar,0,30,0
+Uttar Pradesh | Pilibhit,0,30,0
+Uttar Pradesh | Pratapgarh,0,30,0
+Uttar Pradesh | Rae - Bareily,28,30,28
+Uttar Pradesh | Rampur,0,30,0
+Uttar Pradesh | Saharanpur,0,30,0
+Uttar Pradesh | Santh Kabir Nagar,0,23,0
+Uttar Pradesh | Santh Ravi Das Nagar Bhadoi,0,25,0
+Uttar Pradesh | Shahjahanpur,0,30,0
+Uttar Pradesh | Shravasti,0,23,0
+Uttar Pradesh | Sidharthnagar,0,30,0
+Uttar Pradesh | Sitapur,0,30,0
+Uttar Pradesh | Sonbhadra,30,30,30
+Uttar Pradesh | Sultanpur,0,30,0
+Uttar Pradesh | Unnao,0,30,0
+Uttar Pradesh | Varanasi,0,30,0
+Uttarakhand | Almorah,0,30,0
+Uttarakhand | Bageshwar,0,22,0
+Uttarakhand | Chamoli,0,30,0
+Uttarakhand | Champavat,0,22,0
+Uttarakhand | Dehradun,0,30,0
+Uttarakhand | Garhwal,0,30,0
+Uttarakhand | Haridwar,0,30,0
+Uttarakhand | Nainital,0,30,0
+Uttarakhand | Pithorgarh,0,30,0
+Uttarakhand | Rudraprayag,0,22,0
+Uttarakhand | Tehri Garhwal,0,30,0
+Uttarakhand | Udham Singh Nagar,0,24,0
+Uttarakhand | Uttar Kashi,0,30,0
+West Bengal | 24 - Paraganas North,0,27,0
+West Bengal | Birbhum,22,30,22
+West Bengal | Cooch Behar,0,28,0
+West Bengal | Dakshin Dinajpur,0,24,0
+West Bengal | Jalpaiguri,0,29,0
+West Bengal | Malda,0,30,0
+West Bengal | Murshidabad,23,28,23
+West Bengal | Nadia,23,28,23
+West Bengal | Uttar Dinajpur,0,24,0

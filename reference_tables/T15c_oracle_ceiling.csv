@@ -1,0 +1,7 @@
+crop,predictor,r2
+CHICKPEA,zero (predict no anomaly),-2.9910903815988377e-06
+CHICKPEA,common year oracle,0.24475719683478814
+CHICKPEA,state x year oracle,0.35282212498744414
+WHEAT,zero (predict no anomaly),-4.4414930977509925e-06
+WHEAT,common year oracle,0.27770672905249705
+WHEAT,state x year oracle,0.395531896826413

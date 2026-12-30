@@ -1,0 +1,1029 @@
+design,model,crop,district_id,state,n,gain
+LOYO,gbm,CHICKPEA,Bihar | Aurangabad,Bihar,20,-0.10338662156377931
+LOYO,gbm,CHICKPEA,Bihar | Patna,Bihar,20,-0.3147203827134214
+LOYO,gbm,CHICKPEA,Chhattisgarh | Durg,Chhattisgarh,20,-0.3160004708673186
+LOYO,gbm,CHICKPEA,Chhattisgarh | Rajnandgaon,Chhattisgarh,17,-0.3961174623171256
+LOYO,gbm,CHICKPEA,Gujarat | Ahmedabad,Gujarat,18,0.11960940648703171
+LOYO,gbm,CHICKPEA,Gujarat | Jamnagar,Gujarat,14,0.01275846338243993
+LOYO,gbm,CHICKPEA,Gujarat | Junagadh,Gujarat,14,-0.011964178606085844
+LOYO,gbm,CHICKPEA,Gujarat | Surendranagar,Gujarat,18,0.18716614659333147
+LOYO,gbm,CHICKPEA,Haryana | Bhiwani,Haryana,20,0.14524822826746256
+LOYO,gbm,CHICKPEA,Haryana | Hissar,Haryana,19,-0.08208926240391633
+LOYO,gbm,CHICKPEA,Haryana | Mahendragarh,Haryana,18,0.06830351751342334
+LOYO,gbm,CHICKPEA,Haryana | Sirsa,Haryana,15,0.09968623949082
+LOYO,gbm,CHICKPEA,Karnataka | Bagalkote,Karnataka,20,0.06112300771722105
+LOYO,gbm,CHICKPEA,Karnataka | Belgaum,Karnataka,20,0.07158320992713839
+LOYO,gbm,CHICKPEA,Karnataka | Bidar,Karnataka,20,0.21301400623444788
+LOYO,gbm,CHICKPEA,Karnataka | Bijapur,Karnataka,20,0.08484389905048813
+LOYO,gbm,CHICKPEA,Karnataka | Dharwad,Karnataka,19,0.14018754487551244
+LOYO,gbm,CHICKPEA,Karnataka | Gadag,Karnataka,20,0.02957492893376645
+LOYO,gbm,CHICKPEA,Karnataka | Gulbarga,Karnataka,20,0.29047707575805115
+LOYO,gbm,CHICKPEA,Madhya Pradesh | Balaghat,Madhya Pradesh,19,0.5025191560881191
+LOYO,gbm,CHICKPEA,Madhya Pradesh | Betul,Madhya Pradesh,20,-0.02760659944990039
+LOYO,gbm,CHICKPEA,Madhya Pradesh | Bhind,Madhya Pradesh,18,0.11931842141487356
+LOYO,gbm,CHICKPEA,Madhya Pradesh | Bhopal,Madhya Pradesh,19,0.1719269046067636
+LOYO,gbm,CHICKPEA,Madhya Pradesh | Chhatarpur,Madhya Pradesh,20,0.10703788466917752
+LOYO,gbm,CHICKPEA,Madhya Pradesh | Chhindwara,Madhya Pradesh,20,0.14332787052300663
+LOYO,gbm,CHICKPEA,Madhya Pradesh | Damoh,Madhya Pradesh,20,0.22237865395827427
+LOYO,gbm,CHICKPEA,Madhya Pradesh | Datia,Madhya Pradesh,19,0.4274119515935741
+LOYO,gbm,CHICKPEA,Madhya Pradesh | Dewas,Madhya Pradesh,20,-0.21378163069637293
+LOYO,gbm,CHICKPEA,Madhya Pradesh | Dhar,Madhya Pradesh,20,0.42132922367717973
+LOYO,gbm,CHICKPEA,Madhya Pradesh | Dindori,Madhya Pradesh,20,0.04588593456705624
+LOYO,gbm,CHICKPEA,Madhya Pradesh | Guna,Madhya Pradesh,20,0.18235590491980241
+LOYO,gbm,CHICKPEA,Madhya Pradesh | Gwalior,Madhya Pradesh,20,0.4267619087670046
+LOYO,gbm,CHICKPEA,Madhya Pradesh | Harda,Madhya Pradesh,20,0.2208029987241107
+LOYO,gbm,CHICKPEA,Madhya Pradesh | Hoshangabad,Madhya Pradesh,20,0.6030666287512518
+LOYO,gbm,CHICKPEA,Madhya Pradesh | Indore,Madhya Pradesh,20,0.12122344152713946
+LOYO,gbm,CHICKPEA,Madhya Pradesh | Jabalpur,Madhya Pradesh,20,0.11640347477744567
+LOYO,gbm,CHICKPEA,Madhya Pradesh | Jhabua,Madhya Pradesh,19,-0.06258372255073298
+LOYO,gbm,CHICKPEA,Madhya Pradesh | Katni,Madhya Pradesh,20,-0.12455592265000406
+LOYO,gbm,CHICKPEA,Madhya Pradesh | Khandwa,Madhya Pradesh,20,0.15965659427956444
+LOYO,gbm,CHICKPEA,Madhya Pradesh | Khargone,Madhya Pradesh,18,-0.0863098921959637
+LOYO,gbm,CHICKPEA,Madhya Pradesh | Mandla,Madhya Pradesh,15,0.036870550645220046
+LOYO,gbm,CHICKPEA,Madhya Pradesh | Mandsaur,Madhya Pradesh,20,-0.1472592035481588
+LOYO,gbm,CHICKPEA,Madhya Pradesh | Morena,Madhya Pradesh,17,0.4892950614995349
+LOYO,gbm,CHICKPEA,Madhya Pradesh | Narsinghpur,Madhya Pradesh,20,0.40806898106156503
+LOYO,gbm,CHICKPEA,Madhya Pradesh | Neemuch,Madhya Pradesh,20,0.07087462287400725
+LOYO,gbm,CHICKPEA,Madhya Pradesh | Panna,Madhya Pradesh,20,0.42823909055947623
+LOYO,gbm,CHICKPEA,Madhya Pradesh | Raisen,Madhya Pradesh,20,0.26370816311417317
+LOYO,gbm,CHICKPEA,Madhya Pradesh | Rajgarh,Madhya Pradesh,20,-0.05596240971870343
+LOYO,gbm,CHICKPEA,Madhya Pradesh | Ratlam,Madhya Pradesh,20,0.08186039374149773
+LOYO,gbm,CHICKPEA,Madhya Pradesh | Rewa,Madhya Pradesh,20,0.15870965683340554
+LOYO,gbm,CHICKPEA,Madhya Pradesh | Sagar,Madhya Pradesh,20,0.32551739561242976
+LOYO,gbm,CHICKPEA,Madhya Pradesh | Satna,Madhya Pradesh,20,0.0899251725480765
+LOYO,gbm,CHICKPEA,Madhya Pradesh | Sehore,Madhya Pradesh,20,0.21533734252672376
+LOYO,gbm,CHICKPEA,Madhya Pradesh | Seoni,Madhya Pradesh,20,0.42788428469207385
+LOYO,gbm,CHICKPEA,Madhya Pradesh | Shajapur,Madhya Pradesh,20,0.039613233698466234
+LOYO,gbm,CHICKPEA,Madhya Pradesh | Shivpuri,Madhya Pradesh,20,0.3554342049770018
+LOYO,gbm,CHICKPEA,Madhya Pradesh | Sidhi,Madhya Pradesh,20,-0.07282423490186023
+LOYO,gbm,CHICKPEA,Madhya Pradesh | Tikamgarh,Madhya Pradesh,20,0.46365396303257805
+LOYO,gbm,CHICKPEA,Madhya Pradesh | Ujjain,Madhya Pradesh,20,-0.0914510076463632
+LOYO,gbm,CHICKPEA,Madhya Pradesh | Vidisha,Madhya Pradesh,20,0.3310342634246032
+LOYO,gbm,CHICKPEA,Maharashtra | Ahmednagar,Maharashtra,20,0.32411649419340194
+LOYO,gbm,CHICKPEA,Maharashtra | Akola,Maharashtra,20,-0.06908734700536709
+LOYO,gbm,CHICKPEA,Maharashtra | Amarawati,Maharashtra,20,0.142312415180111
+LOYO,gbm,CHICKPEA,Maharashtra | Aurangabad,Maharashtra,20,0.16029825620945315
+LOYO,gbm,CHICKPEA,Maharashtra | Bhandara,Maharashtra,15,-0.12925577805370594
+LOYO,gbm,CHICKPEA,Maharashtra | Bid,Maharashtra,20,0.4004268067934919
+LOYO,gbm,CHICKPEA,Maharashtra | Buldhana,Maharashtra,20,0.2643098021440575
+LOYO,gbm,CHICKPEA,Maharashtra | Chandrapur,Maharashtra,20,0.15110136913640157
+LOYO,gbm,CHICKPEA,Maharashtra | Dhule,Maharashtra,20,-0.014927768267453961
+LOYO,gbm,CHICKPEA,Maharashtra | Hingoli,Maharashtra,20,-0.010717024920808286
+LOYO,gbm,CHICKPEA,Maharashtra | Jalgaon,Maharashtra,20,0.4664277707124057
+LOYO,gbm,CHICKPEA,Maharashtra | Jalna,Maharashtra,20,0.10849326201566822
+LOYO,gbm,CHICKPEA,Maharashtra | Kolhapur,Maharashtra,18,0.008535315262217808
+LOYO,gbm,CHICKPEA,Maharashtra | Latur,Maharashtra,20,0.23428087715715454
+LOYO,gbm,CHICKPEA,Maharashtra | Nagpur,Maharashtra,20,0.147051016574552
+LOYO,gbm,CHICKPEA,Maharashtra | Nanded,Maharashtra,20,0.17353230352925056
+LOYO,gbm,CHICKPEA,Maharashtra | Nandurbar,Maharashtra,20,0.07560021697941993
+LOYO,gbm,CHICKPEA,Maharashtra | Nasik,Maharashtra,20,0.727276012838113
+LOYO,gbm,CHICKPEA,Maharashtra | Osmanabad,Maharashtra,20,-0.08179904253242108
+LOYO,gbm,CHICKPEA,Maharashtra | Parbhani,Maharashtra,20,0.13427627448397547
+LOYO,gbm,CHICKPEA,Maharashtra | Pune,Maharashtra,20,0.6448022004185393
+LOYO,gbm,CHICKPEA,Maharashtra | Sangli,Maharashtra,20,0.6145969157968227
+LOYO,gbm,CHICKPEA,Maharashtra | Satara,Maharashtra,20,0.3205178694312535
+LOYO,gbm,CHICKPEA,Maharashtra | Solapur,Maharashtra,20,0.028522330897588377
+LOYO,gbm,CHICKPEA,Maharashtra | Wardha,Maharashtra,20,-0.35448976163770995
+LOYO,gbm,CHICKPEA,Maharashtra | Washim,Maharashtra,20,0.048104368105595784
+LOYO,gbm,CHICKPEA,Maharashtra | Yeotmal,Maharashtra,20,0.30344587579461985
+LOYO,gbm,CHICKPEA,Rajasthan | Ajmer,Rajasthan,17,0.23571628661386124
+LOYO,gbm,CHICKPEA,Rajasthan | Alwar,Rajasthan,20,0.15109851060208057
+LOYO,gbm,CHICKPEA,Rajasthan | Banswara,Rajasthan,20,-0.00881675722241151
+LOYO,gbm,CHICKPEA,Rajasthan | Baran,Rajasthan,14,0.08737104816831028
+LOYO,gbm,CHICKPEA,Rajasthan | Bhilwara,Rajasthan,18,0.27597713649829947
+LOYO,gbm,CHICKPEA,Rajasthan | Bikaner,Rajasthan,20,-0.06713740264419013
+LOYO,gbm,CHICKPEA,Rajasthan | Bundi,Rajasthan,15,0.40776053834966813
+LOYO,gbm,CHICKPEA,Rajasthan | Chittorgarh,Rajasthan,18,0.02671852596395199
+LOYO,gbm,CHICKPEA,Rajasthan | Churu,Rajasthan,18,0.1580386959979464
+LOYO,gbm,CHICKPEA,Rajasthan | Dausa,Rajasthan,18,0.018082022231175846
+LOYO,gbm,CHICKPEA,Rajasthan | Dungarpur,Rajasthan,17,-0.06815958802001046
+LOYO,gbm,CHICKPEA,Rajasthan | Ganganagar,Rajasthan,20,0.13641341706599097
+LOYO,gbm,CHICKPEA,Rajasthan | Hanumangarh,Rajasthan,20,-0.11571316514579497
+LOYO,gbm,CHICKPEA,Rajasthan | Jaipur,Rajasthan,20,0.23047070563435634
+LOYO,gbm,CHICKPEA,Rajasthan | Jhalawar,Rajasthan,20,0.12837542236717095
+LOYO,gbm,CHICKPEA,Rajasthan | Jhunjhunu,Rajasthan,20,0.1619751415154266
+LOYO,gbm,CHICKPEA,Rajasthan | Kota,Rajasthan,13,-0.05464435159430452
+LOYO,gbm,CHICKPEA,Rajasthan | Nagaur,Rajasthan,20,0.2764861101331052
+LOYO,gbm,CHICKPEA,Rajasthan | Pali,Rajasthan,17,0.09394904428981699
+LOYO,gbm,CHICKPEA,Rajasthan | Sikar,Rajasthan,20,0.3747196513515896
+LOYO,gbm,CHICKPEA,Rajasthan | Swami Madhopur,Rajasthan,18,0.37809791531876513
+LOYO,gbm,CHICKPEA,Rajasthan | Tonk,Rajasthan,19,0.31828408696023325
+LOYO,gbm,CHICKPEA,Rajasthan | Udaipur,Rajasthan,17,0.14272301791780265
+LOYO,gbm,CHICKPEA,Uttar Pradesh | Allahabad,Uttar Pradesh,20,0.03767409548344829
+LOYO,gbm,CHICKPEA,Uttar Pradesh | Banda,Uttar Pradesh,19,0.11792999827144444
+LOYO,gbm,CHICKPEA,Uttar Pradesh | Chitrakoot,Uttar Pradesh,20,0.08998826054518866
+LOYO,gbm,CHICKPEA,Uttar Pradesh | Fatehpur,Uttar Pradesh,20,0.1364579957395027
+LOYO,gbm,CHICKPEA,Uttar Pradesh | Hamirpur,Uttar Pradesh,20,0.09591126841554132
+LOYO,gbm,CHICKPEA,Uttar Pradesh | Jalaun,Uttar Pradesh,20,0.12945983214437823
+LOYO,gbm,CHICKPEA,Uttar Pradesh | Jaunpur,Uttar Pradesh,14,0.23699997768465952
+LOYO,gbm,CHICKPEA,Uttar Pradesh | Jhansi,Uttar Pradesh,20,0.30396256718518494
+LOYO,gbm,CHICKPEA,Uttar Pradesh | Kanpur Dehat,Uttar Pradesh,20,0.3073217926526
+LOYO,gbm,CHICKPEA,Uttar Pradesh | Kanpur Nagar,Uttar Pradesh,20,0.4530608717912859
+LOYO,gbm,CHICKPEA,Uttar Pradesh | Kushambi,Uttar Pradesh,19,-0.02356045534417156
+LOYO,gbm,CHICKPEA,Uttar Pradesh | Lalitpur,Uttar Pradesh,19,0.4196877328415652
+LOYO,gbm,CHICKPEA,Uttar Pradesh | Mahoba,Uttar Pradesh,20,0.1778180506218873
+LOYO,gbm,CHICKPEA,Uttar Pradesh | Mirzpur,Uttar Pradesh,20,-0.3045442131957027
+LOYO,gbm,CHICKPEA,Uttar Pradesh | Rae - Bareily,Uttar Pradesh,18,0.1686476834901615
+LOYO,gbm,CHICKPEA,Uttar Pradesh | Sonbhadra,Uttar Pradesh,20,0.30858293272062626
+LOYO,gbm,CHICKPEA,West Bengal | Birbhum,West Bengal,20,0.44143594605259207
+LOYO,gbm,CHICKPEA,West Bengal | Murshidabad,West Bengal,17,0.1404144247383525
+LOYO,gbm,WHEAT,Bihar | Aurangabad,Bihar,20,-0.0019521816162104812
+LOYO,gbm,WHEAT,Bihar | Patna,Bihar,20,-0.17772389763902702
+LOYO,gbm,WHEAT,Chhattisgarh | Durg,Chhattisgarh,20,0.053273372153314805
+LOYO,gbm,WHEAT,Chhattisgarh | Rajnandgaon,Chhattisgarh,20,-0.19044618751287246
+LOYO,gbm,WHEAT,Gujarat | Ahmedabad,Gujarat,20,0.1445190250583232
+LOYO,gbm,WHEAT,Gujarat | Jamnagar,Gujarat,14,0.034963575161402555
+LOYO,gbm,WHEAT,Gujarat | Junagadh,Gujarat,20,0.19300185974748593
+LOYO,gbm,WHEAT,Gujarat | Panchmahal,Gujarat,19,-0.09559582468999936
+LOYO,gbm,WHEAT,Gujarat | Surendranagar,Gujarat,20,0.02258969135191904
+LOYO,gbm,WHEAT,Haryana | Bhiwani,Haryana,20,0.38651472232973494
+LOYO,gbm,WHEAT,Haryana | Hissar,Haryana,20,0.20792964017459625
+LOYO,gbm,WHEAT,Haryana | Mahendragarh,Haryana,20,0.34706887583590984
+LOYO,gbm,WHEAT,Haryana | Sirsa,Haryana,20,-0.09129206827580284
+LOYO,gbm,WHEAT,Karnataka | Bagalkote,Karnataka,19,-0.051598586971865326
+LOYO,gbm,WHEAT,Karnataka | Belgaum,Karnataka,20,-0.12355900845201656
+LOYO,gbm,WHEAT,Karnataka | Bidar,Karnataka,15,0.08197254139094119
+LOYO,gbm,WHEAT,Karnataka | Bijapur,Karnataka,19,0.03988147581218497
+LOYO,gbm,WHEAT,Karnataka | Dharwad,Karnataka,20,0.0810783804628667
+LOYO,gbm,WHEAT,Karnataka | Gadag,Karnataka,19,0.051041650385320624
+LOYO,gbm,WHEAT,Karnataka | Gulbarga,Karnataka,19,0.126567335437882
+LOYO,gbm,WHEAT,Madhya Pradesh | Balaghat,Madhya Pradesh,20,0.07551205607951753
+LOYO,gbm,WHEAT,Madhya Pradesh | Betul,Madhya Pradesh,20,-0.040054481068797484
+LOYO,gbm,WHEAT,Madhya Pradesh | Bhind,Madhya Pradesh,20,-0.04466459887948667
+LOYO,gbm,WHEAT,Madhya Pradesh | Bhopal,Madhya Pradesh,20,-0.08809808106782899
+LOYO,gbm,WHEAT,Madhya Pradesh | Chhatarpur,Madhya Pradesh,20,-0.07968403243921707
+LOYO,gbm,WHEAT,Madhya Pradesh | Chhindwara,Madhya Pradesh,20,0.029348825156133
+LOYO,gbm,WHEAT,Madhya Pradesh | Damoh,Madhya Pradesh,20,0.015752975626972816
+LOYO,gbm,WHEAT,Madhya Pradesh | Datia,Madhya Pradesh,20,-0.12128183905060673
+LOYO,gbm,WHEAT,Madhya Pradesh | Dewas,Madhya Pradesh,20,0.014752701542119887
+LOYO,gbm,WHEAT,Madhya Pradesh | Dhar,Madhya Pradesh,20,-0.057452266057569305
+LOYO,gbm,WHEAT,Madhya Pradesh | Dindori,Madhya Pradesh,20,-0.035392515893019824
+LOYO,gbm,WHEAT,Madhya Pradesh | Guna,Madhya Pradesh,20,-0.1305068217757291
+LOYO,gbm,WHEAT,Madhya Pradesh | Gwalior,Madhya Pradesh,20,0.06934539759502774
+LOYO,gbm,WHEAT,Madhya Pradesh | Harda,Madhya Pradesh,20,-0.020308512892687144
+LOYO,gbm,WHEAT,Madhya Pradesh | Hoshangabad,Madhya Pradesh,20,-0.06132126579270721
+LOYO,gbm,WHEAT,Madhya Pradesh | Indore,Madhya Pradesh,20,-0.024683382207070215
+LOYO,gbm,WHEAT,Madhya Pradesh | Jabalpur,Madhya Pradesh,20,0.006083409319820682
+LOYO,gbm,WHEAT,Madhya Pradesh | Jhabua,Madhya Pradesh,19,-0.03509341300214683
+LOYO,gbm,WHEAT,Madhya Pradesh | Katni,Madhya Pradesh,20,-0.09102303134656603
+LOYO,gbm,WHEAT,Madhya Pradesh | Khandwa,Madhya Pradesh,20,-0.03238272183891135
+LOYO,gbm,WHEAT,Madhya Pradesh | Khargone,Madhya Pradesh,20,-0.14766099147993283
+LOYO,gbm,WHEAT,Madhya Pradesh | Mandla,Madhya Pradesh,20,0.009947106774167276
+LOYO,gbm,WHEAT,Madhya Pradesh | Mandsaur,Madhya Pradesh,20,-0.022526244819533952
+LOYO,gbm,WHEAT,Madhya Pradesh | Morena,Madhya Pradesh,20,-0.03557217516910738
+LOYO,gbm,WHEAT,Madhya Pradesh | Narsinghpur,Madhya Pradesh,20,0.252290332734951
+LOYO,gbm,WHEAT,Madhya Pradesh | Neemuch,Madhya Pradesh,20,-0.05133069954247014
+LOYO,gbm,WHEAT,Madhya Pradesh | Panna,Madhya Pradesh,20,-0.09717961659378752
+LOYO,gbm,WHEAT,Madhya Pradesh | Raisen,Madhya Pradesh,20,0.04290204413549339
+LOYO,gbm,WHEAT,Madhya Pradesh | Rajgarh,Madhya Pradesh,20,-0.1238866690939256
+LOYO,gbm,WHEAT,Madhya Pradesh | Ratlam,Madhya Pradesh,20,-0.00937622464397983
+LOYO,gbm,WHEAT,Madhya Pradesh | Rewa,Madhya Pradesh,20,-0.07023041941936715
+LOYO,gbm,WHEAT,Madhya Pradesh | Sagar,Madhya Pradesh,20,0.016493425564293642
+LOYO,gbm,WHEAT,Madhya Pradesh | Satna,Madhya Pradesh,20,-0.08746025682623915
+LOYO,gbm,WHEAT,Madhya Pradesh | Sehore,Madhya Pradesh,20,-0.06620445057716931
+LOYO,gbm,WHEAT,Madhya Pradesh | Seoni,Madhya Pradesh,20,0.06316101987317797
+LOYO,gbm,WHEAT,Madhya Pradesh | Shajapur,Madhya Pradesh,20,0.09885268712412464
+LOYO,gbm,WHEAT,Madhya Pradesh | Shivpuri,Madhya Pradesh,20,-0.0676745177495085
+LOYO,gbm,WHEAT,Madhya Pradesh | Sidhi,Madhya Pradesh,20,-0.06767686580145148
+LOYO,gbm,WHEAT,Madhya Pradesh | Tikamgarh,Madhya Pradesh,20,-0.07832305604514452
+LOYO,gbm,WHEAT,Madhya Pradesh | Ujjain,Madhya Pradesh,20,-0.03130201194906714
+LOYO,gbm,WHEAT,Madhya Pradesh | Vidisha,Madhya Pradesh,20,-0.014181186182148814
+LOYO,gbm,WHEAT,Maharashtra | Ahmednagar,Maharashtra,20,0.016132692830330378
+LOYO,gbm,WHEAT,Maharashtra | Akola,Maharashtra,19,0.020987321325269308
+LOYO,gbm,WHEAT,Maharashtra | Amarawati,Maharashtra,20,0.10319744929766327
+LOYO,gbm,WHEAT,Maharashtra | Aurangabad,Maharashtra,20,0.07611741278170384
+LOYO,gbm,WHEAT,Maharashtra | Bhandara,Maharashtra,20,0.060235198142694915
+LOYO,gbm,WHEAT,Maharashtra | Bid,Maharashtra,20,0.009029418911310262
+LOYO,gbm,WHEAT,Maharashtra | Buldhana,Maharashtra,20,0.05386751433510399
+LOYO,gbm,WHEAT,Maharashtra | Chandrapur,Maharashtra,20,0.026850383640285722
+LOYO,gbm,WHEAT,Maharashtra | Dhule,Maharashtra,20,0.028080849019221272
+LOYO,gbm,WHEAT,Maharashtra | Hingoli,Maharashtra,20,0.02454454696111265
+LOYO,gbm,WHEAT,Maharashtra | Jalgaon,Maharashtra,20,0.046808803926097126
+LOYO,gbm,WHEAT,Maharashtra | Jalna,Maharashtra,19,0.12061718931071212
+LOYO,gbm,WHEAT,Maharashtra | Kolhapur,Maharashtra,15,-0.3964925373072211
+LOYO,gbm,WHEAT,Maharashtra | Latur,Maharashtra,20,0.060809861974007236
+LOYO,gbm,WHEAT,Maharashtra | Nagpur,Maharashtra,20,0.1420813749056671
+LOYO,gbm,WHEAT,Maharashtra | Nanded,Maharashtra,20,0.03313112865014841
+LOYO,gbm,WHEAT,Maharashtra | Nandurbar,Maharashtra,20,-0.023769524520718358
+LOYO,gbm,WHEAT,Maharashtra | Nasik,Maharashtra,20,0.1380416765548469
+LOYO,gbm,WHEAT,Maharashtra | Osmanabad,Maharashtra,20,0.013959051199231597
+LOYO,gbm,WHEAT,Maharashtra | Parbhani,Maharashtra,20,0.04299061511308027
+LOYO,gbm,WHEAT,Maharashtra | Pune,Maharashtra,20,0.12762004485675718
+LOYO,gbm,WHEAT,Maharashtra | Sangli,Maharashtra,20,-0.04764067568813504
+LOYO,gbm,WHEAT,Maharashtra | Satara,Maharashtra,20,0.41857536647817933
+LOYO,gbm,WHEAT,Maharashtra | Solapur,Maharashtra,20,0.03540238936835866
+LOYO,gbm,WHEAT,Maharashtra | Wardha,Maharashtra,20,0.16546790916412232
+LOYO,gbm,WHEAT,Maharashtra | Washim,Maharashtra,19,0.060058617026261786
+LOYO,gbm,WHEAT,Maharashtra | Yeotmal,Maharashtra,20,-0.013546168588167054
+LOYO,gbm,WHEAT,Rajasthan | Ajmer,Rajasthan,20,0.18377319323450672
+LOYO,gbm,WHEAT,Rajasthan | Alwar,Rajasthan,20,0.7320149320351909
+LOYO,gbm,WHEAT,Rajasthan | Banswara,Rajasthan,20,0.042260657309354854
+LOYO,gbm,WHEAT,Rajasthan | Baran,Rajasthan,20,0.17834169941164654
+LOYO,gbm,WHEAT,Rajasthan | Bhilwara,Rajasthan,20,0.03215025824286904
+LOYO,gbm,WHEAT,Rajasthan | Bikaner,Rajasthan,20,-0.025767910824151682
+LOYO,gbm,WHEAT,Rajasthan | Bundi,Rajasthan,20,0.09574487402810992
+LOYO,gbm,WHEAT,Rajasthan | Chittorgarh,Rajasthan,20,0.17350926782483936
+LOYO,gbm,WHEAT,Rajasthan | Churu,Rajasthan,20,0.027465591883229497
+LOYO,gbm,WHEAT,Rajasthan | Dausa,Rajasthan,20,-0.0047759230951050355
+LOYO,gbm,WHEAT,Rajasthan | Dungarpur,Rajasthan,20,0.22499947952190041
+LOYO,gbm,WHEAT,Rajasthan | Ganganagar,Rajasthan,20,-0.3046320213721793
+LOYO,gbm,WHEAT,Rajasthan | Hanumangarh,Rajasthan,20,-0.1582008391427245
+LOYO,gbm,WHEAT,Rajasthan | Jaipur,Rajasthan,20,0.2044209809118496
+LOYO,gbm,WHEAT,Rajasthan | Jhalawar,Rajasthan,20,0.1915633475134668
+LOYO,gbm,WHEAT,Rajasthan | Jhunjhunu,Rajasthan,20,0.11786207618342488
+LOYO,gbm,WHEAT,Rajasthan | Kota,Rajasthan,20,0.1225555469018027
+LOYO,gbm,WHEAT,Rajasthan | Nagaur,Rajasthan,20,0.05847168255057748
+LOYO,gbm,WHEAT,Rajasthan | Pali,Rajasthan,20,0.13185004088352922
+LOYO,gbm,WHEAT,Rajasthan | Sikar,Rajasthan,20,0.2313867842753541
+LOYO,gbm,WHEAT,Rajasthan | Swami Madhopur,Rajasthan,20,0.023753217313251876
+LOYO,gbm,WHEAT,Rajasthan | Tonk,Rajasthan,20,0.13752445878559758
+LOYO,gbm,WHEAT,Rajasthan | Udaipur,Rajasthan,20,-0.12112067759530372
+LOYO,gbm,WHEAT,Uttar Pradesh | Allahabad,Uttar Pradesh,20,-0.0025504021138222795
+LOYO,gbm,WHEAT,Uttar Pradesh | Banda,Uttar Pradesh,20,0.05087624656153647
+LOYO,gbm,WHEAT,Uttar Pradesh | Chitrakoot,Uttar Pradesh,20,0.021261834320507315
+LOYO,gbm,WHEAT,Uttar Pradesh | Fatehpur,Uttar Pradesh,20,0.15104447634572818
+LOYO,gbm,WHEAT,Uttar Pradesh | Hamirpur,Uttar Pradesh,20,0.02767931288893645
+LOYO,gbm,WHEAT,Uttar Pradesh | Jalaun,Uttar Pradesh,20,0.036605714607038625
+LOYO,gbm,WHEAT,Uttar Pradesh | Jaunpur,Uttar Pradesh,20,-0.042155732650597744
+LOYO,gbm,WHEAT,Uttar Pradesh | Jhansi,Uttar Pradesh,20,0.08590336911371976
+LOYO,gbm,WHEAT,Uttar Pradesh | Kanpur Dehat,Uttar Pradesh,20,0.1140646432543032
+LOYO,gbm,WHEAT,Uttar Pradesh | Kanpur Nagar,Uttar Pradesh,20,0.11327383453133273
+LOYO,gbm,WHEAT,Uttar Pradesh | Kushambi,Uttar Pradesh,20,0.11885823348091905
+LOYO,gbm,WHEAT,Uttar Pradesh | Lalitpur,Uttar Pradesh,20,0.051523654256113806
+LOYO,gbm,WHEAT,Uttar Pradesh | Mahoba,Uttar Pradesh,19,0.06693662980552234
+LOYO,gbm,WHEAT,Uttar Pradesh | Mirzpur,Uttar Pradesh,20,-0.13595945733503365
+LOYO,gbm,WHEAT,Uttar Pradesh | Rae - Bareily,Uttar Pradesh,20,-0.1096922588138849
+LOYO,gbm,WHEAT,Uttar Pradesh | Sonbhadra,Uttar Pradesh,20,0.04818133269376151
+LOYO,gbm,WHEAT,West Bengal | Birbhum,West Bengal,20,-0.5871935112876705
+LOYO,gbm,WHEAT,West Bengal | Murshidabad,West Bengal,18,-0.0066801072888686
+LOYO,ridge,CHICKPEA,Bihar | Aurangabad,Bihar,20,-0.02387526443911369
+LOYO,ridge,CHICKPEA,Bihar | Patna,Bihar,20,-0.0655621428313616
+LOYO,ridge,CHICKPEA,Chhattisgarh | Durg,Chhattisgarh,20,0.02759500394982399
+LOYO,ridge,CHICKPEA,Chhattisgarh | Rajnandgaon,Chhattisgarh,17,0.14386569856154713
+LOYO,ridge,CHICKPEA,Gujarat | Ahmedabad,Gujarat,18,0.07549951445845453
+LOYO,ridge,CHICKPEA,Gujarat | Jamnagar,Gujarat,14,0.12045028634724819
+LOYO,ridge,CHICKPEA,Gujarat | Junagadh,Gujarat,14,-0.1114693895638311
+LOYO,ridge,CHICKPEA,Gujarat | Surendranagar,Gujarat,18,0.181143637130395
+LOYO,ridge,CHICKPEA,Haryana | Bhiwani,Haryana,20,0.04677676496513817
+LOYO,ridge,CHICKPEA,Haryana | Hissar,Haryana,19,0.0490258611447973
+LOYO,ridge,CHICKPEA,Haryana | Mahendragarh,Haryana,18,0.035417935839637135
+LOYO,ridge,CHICKPEA,Haryana | Sirsa,Haryana,15,0.2296736120257522
+LOYO,ridge,CHICKPEA,Karnataka | Bagalkote,Karnataka,20,0.06232255255010671
+LOYO,ridge,CHICKPEA,Karnataka | Belgaum,Karnataka,20,0.029119883429650398
+LOYO,ridge,CHICKPEA,Karnataka | Bidar,Karnataka,20,0.20241382975436883
+LOYO,ridge,CHICKPEA,Karnataka | Bijapur,Karnataka,20,0.055825773393582474
+LOYO,ridge,CHICKPEA,Karnataka | Dharwad,Karnataka,19,0.15536487193223333
+LOYO,ridge,CHICKPEA,Karnataka | Gadag,Karnataka,20,0.06808145412181717
+LOYO,ridge,CHICKPEA,Karnataka | Gulbarga,Karnataka,20,0.057270183413160806
+LOYO,ridge,CHICKPEA,Madhya Pradesh | Balaghat,Madhya Pradesh,19,0.2888063512137804
+LOYO,ridge,CHICKPEA,Madhya Pradesh | Betul,Madhya Pradesh,20,0.09577574136476107
+LOYO,ridge,CHICKPEA,Madhya Pradesh | Bhind,Madhya Pradesh,18,0.12050172750365097
+LOYO,ridge,CHICKPEA,Madhya Pradesh | Bhopal,Madhya Pradesh,19,0.03616723121233548
+LOYO,ridge,CHICKPEA,Madhya Pradesh | Chhatarpur,Madhya Pradesh,20,0.31577897218585727
+LOYO,ridge,CHICKPEA,Madhya Pradesh | Chhindwara,Madhya Pradesh,20,0.04012897817389106
+LOYO,ridge,CHICKPEA,Madhya Pradesh | Damoh,Madhya Pradesh,20,0.2138059733483537
+LOYO,ridge,CHICKPEA,Madhya Pradesh | Datia,Madhya Pradesh,19,0.0441069913213432
+LOYO,ridge,CHICKPEA,Madhya Pradesh | Dewas,Madhya Pradesh,20,-0.09734363443355094
+LOYO,ridge,CHICKPEA,Madhya Pradesh | Dhar,Madhya Pradesh,20,0.18512505505251028
+LOYO,ridge,CHICKPEA,Madhya Pradesh | Dindori,Madhya Pradesh,20,-0.05113356212102583
+LOYO,ridge,CHICKPEA,Madhya Pradesh | Guna,Madhya Pradesh,20,-0.017963698164534175
+LOYO,ridge,CHICKPEA,Madhya Pradesh | Gwalior,Madhya Pradesh,20,0.3658575707943667
+LOYO,ridge,CHICKPEA,Madhya Pradesh | Harda,Madhya Pradesh,20,0.01133144486273847
+LOYO,ridge,CHICKPEA,Madhya Pradesh | Hoshangabad,Madhya Pradesh,20,0.17535863275396563
+LOYO,ridge,CHICKPEA,Madhya Pradesh | Indore,Madhya Pradesh,20,0.05043725999819844
+LOYO,ridge,CHICKPEA,Madhya Pradesh | Jabalpur,Madhya Pradesh,20,0.1979018300090027
+LOYO,ridge,CHICKPEA,Madhya Pradesh | Jhabua,Madhya Pradesh,19,-0.055177641841164735
+LOYO,ridge,CHICKPEA,Madhya Pradesh | Katni,Madhya Pradesh,20,-0.27728045037850435
+LOYO,ridge,CHICKPEA,Madhya Pradesh | Khandwa,Madhya Pradesh,20,-0.15992947180132824
+LOYO,ridge,CHICKPEA,Madhya Pradesh | Khargone,Madhya Pradesh,18,0.09656221069381556
+LOYO,ridge,CHICKPEA,Madhya Pradesh | Mandla,Madhya Pradesh,15,-0.13586160302675152
+LOYO,ridge,CHICKPEA,Madhya Pradesh | Mandsaur,Madhya Pradesh,20,-0.11901313210717691
+LOYO,ridge,CHICKPEA,Madhya Pradesh | Morena,Madhya Pradesh,17,-0.06672898242348727
+LOYO,ridge,CHICKPEA,Madhya Pradesh | Narsinghpur,Madhya Pradesh,20,0.3662524412063228
+LOYO,ridge,CHICKPEA,Madhya Pradesh | Neemuch,Madhya Pradesh,20,0.05543789554835749
+LOYO,ridge,CHICKPEA,Madhya Pradesh | Panna,Madhya Pradesh,20,0.5477165164067166
+LOYO,ridge,CHICKPEA,Madhya Pradesh | Raisen,Madhya Pradesh,20,-0.012257642059940883
+LOYO,ridge,CHICKPEA,Madhya Pradesh | Rajgarh,Madhya Pradesh,20,-0.012559769935348401
+LOYO,ridge,CHICKPEA,Madhya Pradesh | Ratlam,Madhya Pradesh,20,0.05300311895133567
+LOYO,ridge,CHICKPEA,Madhya Pradesh | Rewa,Madhya Pradesh,20,0.35654107396832807
+LOYO,ridge,CHICKPEA,Madhya Pradesh | Sagar,Madhya Pradesh,20,0.1069163393029364
+LOYO,ridge,CHICKPEA,Madhya Pradesh | Satna,Madhya Pradesh,20,0.10908740688247699
+LOYO,ridge,CHICKPEA,Madhya Pradesh | Sehore,Madhya Pradesh,20,-0.2771613814440158
+LOYO,ridge,CHICKPEA,Madhya Pradesh | Seoni,Madhya Pradesh,20,-0.0552396613877591
+LOYO,ridge,CHICKPEA,Madhya Pradesh | Shajapur,Madhya Pradesh,20,-0.07750976922297784
+LOYO,ridge,CHICKPEA,Madhya Pradesh | Shivpuri,Madhya Pradesh,20,0.28490919672341375
+LOYO,ridge,CHICKPEA,Madhya Pradesh | Sidhi,Madhya Pradesh,20,0.08272464319971295
+LOYO,ridge,CHICKPEA,Madhya Pradesh | Tikamgarh,Madhya Pradesh,20,0.3481184919024164
+LOYO,ridge,CHICKPEA,Madhya Pradesh | Ujjain,Madhya Pradesh,20,-0.07923861897131192
+LOYO,ridge,CHICKPEA,Madhya Pradesh | Vidisha,Madhya Pradesh,20,0.20243302876739386
+LOYO,ridge,CHICKPEA,Maharashtra | Ahmednagar,Maharashtra,20,0.17256556985695617
+LOYO,ridge,CHICKPEA,Maharashtra | Akola,Maharashtra,20,-0.10538663512079963
+LOYO,ridge,CHICKPEA,Maharashtra | Amarawati,Maharashtra,20,-0.07224805438267906
+LOYO,ridge,CHICKPEA,Maharashtra | Aurangabad,Maharashtra,20,0.043470053776915624
+LOYO,ridge,CHICKPEA,Maharashtra | Bhandara,Maharashtra,15,-0.014691361835817152
+LOYO,ridge,CHICKPEA,Maharashtra | Bid,Maharashtra,20,0.05429398287913786
+LOYO,ridge,CHICKPEA,Maharashtra | Buldhana,Maharashtra,20,0.114314124165145
+LOYO,ridge,CHICKPEA,Maharashtra | Chandrapur,Maharashtra,20,0.0046831866299378464
+LOYO,ridge,CHICKPEA,Maharashtra | Dhule,Maharashtra,20,0.07798616700378765
+LOYO,ridge,CHICKPEA,Maharashtra | Hingoli,Maharashtra,20,0.0012188457336388696
+LOYO,ridge,CHICKPEA,Maharashtra | Jalgaon,Maharashtra,20,0.1504832360185954
+LOYO,ridge,CHICKPEA,Maharashtra | Jalna,Maharashtra,20,-0.04096547698856477
+LOYO,ridge,CHICKPEA,Maharashtra | Kolhapur,Maharashtra,18,-0.6325058066540259
+LOYO,ridge,CHICKPEA,Maharashtra | Latur,Maharashtra,20,0.007917219766335816
+LOYO,ridge,CHICKPEA,Maharashtra | Nagpur,Maharashtra,20,0.20316720437707855
+LOYO,ridge,CHICKPEA,Maharashtra | Nanded,Maharashtra,20,0.24140582386537401
+LOYO,ridge,CHICKPEA,Maharashtra | Nandurbar,Maharashtra,20,0.2435398800741109
+LOYO,ridge,CHICKPEA,Maharashtra | Nasik,Maharashtra,20,0.06142385902335267
+LOYO,ridge,CHICKPEA,Maharashtra | Osmanabad,Maharashtra,20,-0.03633919196337127
+LOYO,ridge,CHICKPEA,Maharashtra | Parbhani,Maharashtra,20,0.023952224807356728
+LOYO,ridge,CHICKPEA,Maharashtra | Pune,Maharashtra,20,0.30626853373058954
+LOYO,ridge,CHICKPEA,Maharashtra | Sangli,Maharashtra,20,0.009222222638721002
+LOYO,ridge,CHICKPEA,Maharashtra | Satara,Maharashtra,20,-0.09100452311100367
+LOYO,ridge,CHICKPEA,Maharashtra | Solapur,Maharashtra,20,0.052623892061984444
+LOYO,ridge,CHICKPEA,Maharashtra | Wardha,Maharashtra,20,0.08937536147580999
+LOYO,ridge,CHICKPEA,Maharashtra | Washim,Maharashtra,20,0.09751209074611011
+LOYO,ridge,CHICKPEA,Maharashtra | Yeotmal,Maharashtra,20,0.25883629584460677
+LOYO,ridge,CHICKPEA,Rajasthan | Ajmer,Rajasthan,17,0.20743075793548035
+LOYO,ridge,CHICKPEA,Rajasthan | Alwar,Rajasthan,20,0.14322997911486238
+LOYO,ridge,CHICKPEA,Rajasthan | Banswara,Rajasthan,20,-0.2526294698521442
+LOYO,ridge,CHICKPEA,Rajasthan | Baran,Rajasthan,14,0.06877427143870544
+LOYO,ridge,CHICKPEA,Rajasthan | Bhilwara,Rajasthan,18,-0.031768976894204055
+LOYO,ridge,CHICKPEA,Rajasthan | Bikaner,Rajasthan,20,-0.12441586375265758
+LOYO,ridge,CHICKPEA,Rajasthan | Bundi,Rajasthan,15,0.1267053475523447
+LOYO,ridge,CHICKPEA,Rajasthan | Chittorgarh,Rajasthan,18,0.0631819565978969
+LOYO,ridge,CHICKPEA,Rajasthan | Churu,Rajasthan,18,0.007846808447743124
+LOYO,ridge,CHICKPEA,Rajasthan | Dausa,Rajasthan,18,0.11897443613236856
+LOYO,ridge,CHICKPEA,Rajasthan | Dungarpur,Rajasthan,17,0.05647689888343615
+LOYO,ridge,CHICKPEA,Rajasthan | Ganganagar,Rajasthan,20,-0.11019480620148285
+LOYO,ridge,CHICKPEA,Rajasthan | Hanumangarh,Rajasthan,20,-0.18387345187401682
+LOYO,ridge,CHICKPEA,Rajasthan | Jaipur,Rajasthan,20,-0.02815564530292365
+LOYO,ridge,CHICKPEA,Rajasthan | Jhalawar,Rajasthan,20,-0.008084744073500712
+LOYO,ridge,CHICKPEA,Rajasthan | Jhunjhunu,Rajasthan,20,-0.11999752793966417
+LOYO,ridge,CHICKPEA,Rajasthan | Kota,Rajasthan,13,-0.26290615400601297
+LOYO,ridge,CHICKPEA,Rajasthan | Nagaur,Rajasthan,20,0.09877724971485224
+LOYO,ridge,CHICKPEA,Rajasthan | Pali,Rajasthan,17,-0.008905186095661873
+LOYO,ridge,CHICKPEA,Rajasthan | Sikar,Rajasthan,20,-0.10798565156531298
+LOYO,ridge,CHICKPEA,Rajasthan | Swami Madhopur,Rajasthan,18,-0.11595765167348614
+LOYO,ridge,CHICKPEA,Rajasthan | Tonk,Rajasthan,19,0.16223171534996755
+LOYO,ridge,CHICKPEA,Rajasthan | Udaipur,Rajasthan,17,-0.04152269290427226
+LOYO,ridge,CHICKPEA,Uttar Pradesh | Allahabad,Uttar Pradesh,20,0.1676741723102189
+LOYO,ridge,CHICKPEA,Uttar Pradesh | Banda,Uttar Pradesh,19,0.24283630483122398
+LOYO,ridge,CHICKPEA,Uttar Pradesh | Chitrakoot,Uttar Pradesh,20,0.253149678050777
+LOYO,ridge,CHICKPEA,Uttar Pradesh | Fatehpur,Uttar Pradesh,20,0.28869374678333326
+LOYO,ridge,CHICKPEA,Uttar Pradesh | Hamirpur,Uttar Pradesh,20,0.2731639183673884
+LOYO,ridge,CHICKPEA,Uttar Pradesh | Jalaun,Uttar Pradesh,20,0.331403603699909
+LOYO,ridge,CHICKPEA,Uttar Pradesh | Jaunpur,Uttar Pradesh,14,0.026755496983309857
+LOYO,ridge,CHICKPEA,Uttar Pradesh | Jhansi,Uttar Pradesh,20,0.337182311090126
+LOYO,ridge,CHICKPEA,Uttar Pradesh | Kanpur Dehat,Uttar Pradesh,20,0.35913044673335537
+LOYO,ridge,CHICKPEA,Uttar Pradesh | Kanpur Nagar,Uttar Pradesh,20,0.29529215813532506
+LOYO,ridge,CHICKPEA,Uttar Pradesh | Kushambi,Uttar Pradesh,19,0.26088874335084683
+LOYO,ridge,CHICKPEA,Uttar Pradesh | Lalitpur,Uttar Pradesh,19,0.38089634332678163
+LOYO,ridge,CHICKPEA,Uttar Pradesh | Mahoba,Uttar Pradesh,20,0.15072838852516215
+LOYO,ridge,CHICKPEA,Uttar Pradesh | Mirzpur,Uttar Pradesh,20,-0.0963840500095634
+LOYO,ridge,CHICKPEA,Uttar Pradesh | Rae - Bareily,Uttar Pradesh,18,0.17255355361130253
+LOYO,ridge,CHICKPEA,Uttar Pradesh | Sonbhadra,Uttar Pradesh,20,0.17072035750845416
+LOYO,ridge,CHICKPEA,West Bengal | Birbhum,West Bengal,20,-0.33999447114461995
+LOYO,ridge,CHICKPEA,West Bengal | Murshidabad,West Bengal,17,-0.09176266692460447
+LOYO,ridge,WHEAT,Bihar | Aurangabad,Bihar,20,0.0158337924241428
+LOYO,ridge,WHEAT,Bihar | Patna,Bihar,20,0.014765511553367179
+LOYO,ridge,WHEAT,Chhattisgarh | Durg,Chhattisgarh,20,0.051271636649461445
+LOYO,ridge,WHEAT,Chhattisgarh | Rajnandgaon,Chhattisgarh,20,0.028261796073789158
+LOYO,ridge,WHEAT,Gujarat | Ahmedabad,Gujarat,20,0.08894437151618313
+LOYO,ridge,WHEAT,Gujarat | Jamnagar,Gujarat,14,-0.03326619345777167
+LOYO,ridge,WHEAT,Gujarat | Junagadh,Gujarat,20,0.07970596630823963
+LOYO,ridge,WHEAT,Gujarat | Panchmahal,Gujarat,19,-0.05552557080256282
+LOYO,ridge,WHEAT,Gujarat | Surendranagar,Gujarat,20,0.06090704378060846
+LOYO,ridge,WHEAT,Haryana | Bhiwani,Haryana,20,-0.0514466123111358
+LOYO,ridge,WHEAT,Haryana | Hissar,Haryana,20,0.19769567673285163
+LOYO,ridge,WHEAT,Haryana | Mahendragarh,Haryana,20,-0.07346848069432929
+LOYO,ridge,WHEAT,Haryana | Sirsa,Haryana,20,0.14512754456458166
+LOYO,ridge,WHEAT,Karnataka | Bagalkote,Karnataka,19,-0.06011462392133914
+LOYO,ridge,WHEAT,Karnataka | Belgaum,Karnataka,20,-0.01838187211918579
+LOYO,ridge,WHEAT,Karnataka | Bidar,Karnataka,15,-0.008561158262377863
+LOYO,ridge,WHEAT,Karnataka | Bijapur,Karnataka,19,0.0031874701246133383
+LOYO,ridge,WHEAT,Karnataka | Dharwad,Karnataka,20,0.04543483047537342
+LOYO,ridge,WHEAT,Karnataka | Gadag,Karnataka,19,-0.006443094963085516
+LOYO,ridge,WHEAT,Karnataka | Gulbarga,Karnataka,19,0.060202726532026324
+LOYO,ridge,WHEAT,Madhya Pradesh | Balaghat,Madhya Pradesh,20,0.08413286023464112
+LOYO,ridge,WHEAT,Madhya Pradesh | Betul,Madhya Pradesh,20,0.012520093258125064
+LOYO,ridge,WHEAT,Madhya Pradesh | Bhind,Madhya Pradesh,20,-0.17930591948428948
+LOYO,ridge,WHEAT,Madhya Pradesh | Bhopal,Madhya Pradesh,20,-0.07771121613636807
+LOYO,ridge,WHEAT,Madhya Pradesh | Chhatarpur,Madhya Pradesh,20,-0.12740314955809393
+LOYO,ridge,WHEAT,Madhya Pradesh | Chhindwara,Madhya Pradesh,20,0.06534059864527335
+LOYO,ridge,WHEAT,Madhya Pradesh | Damoh,Madhya Pradesh,20,0.2482359811692798
+LOYO,ridge,WHEAT,Madhya Pradesh | Datia,Madhya Pradesh,20,-0.08531142904554796
+LOYO,ridge,WHEAT,Madhya Pradesh | Dewas,Madhya Pradesh,20,-0.022374537080947842
+LOYO,ridge,WHEAT,Madhya Pradesh | Dhar,Madhya Pradesh,20,0.08444861938760855
+LOYO,ridge,WHEAT,Madhya Pradesh | Dindori,Madhya Pradesh,20,-0.0007230216098710433
+LOYO,ridge,WHEAT,Madhya Pradesh | Guna,Madhya Pradesh,20,-0.0853826028197094
+LOYO,ridge,WHEAT,Madhya Pradesh | Gwalior,Madhya Pradesh,20,0.025069979576964004
+LOYO,ridge,WHEAT,Madhya Pradesh | Harda,Madhya Pradesh,20,0.018643228987764646
+LOYO,ridge,WHEAT,Madhya Pradesh | Hoshangabad,Madhya Pradesh,20,0.006433906827008586
+LOYO,ridge,WHEAT,Madhya Pradesh | Indore,Madhya Pradesh,20,0.009848670604077613
+LOYO,ridge,WHEAT,Madhya Pradesh | Jabalpur,Madhya Pradesh,20,-0.023856341306063178
+LOYO,ridge,WHEAT,Madhya Pradesh | Jhabua,Madhya Pradesh,19,-0.05065944053874562
+LOYO,ridge,WHEAT,Madhya Pradesh | Katni,Madhya Pradesh,20,-0.06469473815198695
+LOYO,ridge,WHEAT,Madhya Pradesh | Khandwa,Madhya Pradesh,20,0.047868788615731246
+LOYO,ridge,WHEAT,Madhya Pradesh | Khargone,Madhya Pradesh,20,0.14912528698691796
+LOYO,ridge,WHEAT,Madhya Pradesh | Mandla,Madhya Pradesh,20,-0.0012117250923345468
+LOYO,ridge,WHEAT,Madhya Pradesh | Mandsaur,Madhya Pradesh,20,-0.04431454731077625
+LOYO,ridge,WHEAT,Madhya Pradesh | Morena,Madhya Pradesh,20,-0.1010064516553084
+LOYO,ridge,WHEAT,Madhya Pradesh | Narsinghpur,Madhya Pradesh,20,0.23600141372470024
+LOYO,ridge,WHEAT,Madhya Pradesh | Neemuch,Madhya Pradesh,20,-0.18716298382005722
+LOYO,ridge,WHEAT,Madhya Pradesh | Panna,Madhya Pradesh,20,0.09967467252338195
+LOYO,ridge,WHEAT,Madhya Pradesh | Raisen,Madhya Pradesh,20,-0.032508208772707554
+LOYO,ridge,WHEAT,Madhya Pradesh | Rajgarh,Madhya Pradesh,20,-0.0073617301825705875
+LOYO,ridge,WHEAT,Madhya Pradesh | Ratlam,Madhya Pradesh,20,0.2647146132328935
+LOYO,ridge,WHEAT,Madhya Pradesh | Rewa,Madhya Pradesh,20,-0.1338181776924901
+LOYO,ridge,WHEAT,Madhya Pradesh | Sagar,Madhya Pradesh,20,-0.03899256826338022
+LOYO,ridge,WHEAT,Madhya Pradesh | Satna,Madhya Pradesh,20,-0.15258249119340425
+LOYO,ridge,WHEAT,Madhya Pradesh | Sehore,Madhya Pradesh,20,-0.06438020812667795
+LOYO,ridge,WHEAT,Madhya Pradesh | Seoni,Madhya Pradesh,20,-0.07431681500994589
+LOYO,ridge,WHEAT,Madhya Pradesh | Shajapur,Madhya Pradesh,20,0.07989955485774185
+LOYO,ridge,WHEAT,Madhya Pradesh | Shivpuri,Madhya Pradesh,20,-0.04130519098676866
+LOYO,ridge,WHEAT,Madhya Pradesh | Sidhi,Madhya Pradesh,20,-0.10347130855859693
+LOYO,ridge,WHEAT,Madhya Pradesh | Tikamgarh,Madhya Pradesh,20,0.01984126270181377
+LOYO,ridge,WHEAT,Madhya Pradesh | Ujjain,Madhya Pradesh,20,-0.02393346421260062
+LOYO,ridge,WHEAT,Madhya Pradesh | Vidisha,Madhya Pradesh,20,0.02652549731044394
+LOYO,ridge,WHEAT,Maharashtra | Ahmednagar,Maharashtra,20,0.0766661691826115
+LOYO,ridge,WHEAT,Maharashtra | Akola,Maharashtra,19,0.11474214846937367
+LOYO,ridge,WHEAT,Maharashtra | Amarawati,Maharashtra,20,0.1347881429757095
+LOYO,ridge,WHEAT,Maharashtra | Aurangabad,Maharashtra,20,0.050473300188740675
+LOYO,ridge,WHEAT,Maharashtra | Bhandara,Maharashtra,20,0.08493221093655612
+LOYO,ridge,WHEAT,Maharashtra | Bid,Maharashtra,20,0.026344973004867128
+LOYO,ridge,WHEAT,Maharashtra | Buldhana,Maharashtra,20,0.13716340776948244
+LOYO,ridge,WHEAT,Maharashtra | Chandrapur,Maharashtra,20,0.037812865689784494
+LOYO,ridge,WHEAT,Maharashtra | Dhule,Maharashtra,20,0.19407063500180075
+LOYO,ridge,WHEAT,Maharashtra | Hingoli,Maharashtra,20,0.04785508344216998
+LOYO,ridge,WHEAT,Maharashtra | Jalgaon,Maharashtra,20,0.14538829522750035
+LOYO,ridge,WHEAT,Maharashtra | Jalna,Maharashtra,19,0.011604074412350049
+LOYO,ridge,WHEAT,Maharashtra | Kolhapur,Maharashtra,15,-0.2822415579644573
+LOYO,ridge,WHEAT,Maharashtra | Latur,Maharashtra,20,0.011382125694701152
+LOYO,ridge,WHEAT,Maharashtra | Nagpur,Maharashtra,20,0.09885477135582145
+LOYO,ridge,WHEAT,Maharashtra | Nanded,Maharashtra,20,0.012361769043858295
+LOYO,ridge,WHEAT,Maharashtra | Nandurbar,Maharashtra,20,0.0992566221649379
+LOYO,ridge,WHEAT,Maharashtra | Nasik,Maharashtra,20,0.17252204415272915
+LOYO,ridge,WHEAT,Maharashtra | Osmanabad,Maharashtra,20,-0.01613124437031048
+LOYO,ridge,WHEAT,Maharashtra | Parbhani,Maharashtra,20,0.019202583853018
+LOYO,ridge,WHEAT,Maharashtra | Pune,Maharashtra,20,0.03057935238167705
+LOYO,ridge,WHEAT,Maharashtra | Sangli,Maharashtra,20,-0.19651414453260882
+LOYO,ridge,WHEAT,Maharashtra | Satara,Maharashtra,20,0.05202260196445919
+LOYO,ridge,WHEAT,Maharashtra | Solapur,Maharashtra,20,0.0365836141350284
+LOYO,ridge,WHEAT,Maharashtra | Wardha,Maharashtra,20,0.1463207181214181
+LOYO,ridge,WHEAT,Maharashtra | Washim,Maharashtra,19,0.06805226782959164
+LOYO,ridge,WHEAT,Maharashtra | Yeotmal,Maharashtra,20,0.15567900819843705
+LOYO,ridge,WHEAT,Rajasthan | Ajmer,Rajasthan,20,0.07842422931133056
+LOYO,ridge,WHEAT,Rajasthan | Alwar,Rajasthan,20,0.11587211788410122
+LOYO,ridge,WHEAT,Rajasthan | Banswara,Rajasthan,20,-0.03386787242616109
+LOYO,ridge,WHEAT,Rajasthan | Baran,Rajasthan,20,0.11722298239206604
+LOYO,ridge,WHEAT,Rajasthan | Bhilwara,Rajasthan,20,0.06646360247514232
+LOYO,ridge,WHEAT,Rajasthan | Bikaner,Rajasthan,20,-0.08717261786526588
+LOYO,ridge,WHEAT,Rajasthan | Bundi,Rajasthan,20,0.08137633138400958
+LOYO,ridge,WHEAT,Rajasthan | Chittorgarh,Rajasthan,20,0.07077803211523852
+LOYO,ridge,WHEAT,Rajasthan | Churu,Rajasthan,20,-0.03846135243382729
+LOYO,ridge,WHEAT,Rajasthan | Dausa,Rajasthan,20,-0.1168099343888501
+LOYO,ridge,WHEAT,Rajasthan | Dungarpur,Rajasthan,20,-0.0046124226852513805
+LOYO,ridge,WHEAT,Rajasthan | Ganganagar,Rajasthan,20,-0.12578861829805055
+LOYO,ridge,WHEAT,Rajasthan | Hanumangarh,Rajasthan,20,0.02132915044414297
+LOYO,ridge,WHEAT,Rajasthan | Jaipur,Rajasthan,20,-0.0671486900810619
+LOYO,ridge,WHEAT,Rajasthan | Jhalawar,Rajasthan,20,0.21230947011896198
+LOYO,ridge,WHEAT,Rajasthan | Jhunjhunu,Rajasthan,20,-0.31433434721547665
+LOYO,ridge,WHEAT,Rajasthan | Kota,Rajasthan,20,0.07005560118436978
+LOYO,ridge,WHEAT,Rajasthan | Nagaur,Rajasthan,20,0.006970300204550519
+LOYO,ridge,WHEAT,Rajasthan | Pali,Rajasthan,20,-0.015938054891157488
+LOYO,ridge,WHEAT,Rajasthan | Sikar,Rajasthan,20,-0.15978952474789415
+LOYO,ridge,WHEAT,Rajasthan | Swami Madhopur,Rajasthan,20,0.0346567949876287
+LOYO,ridge,WHEAT,Rajasthan | Tonk,Rajasthan,20,0.04076860881919857
+LOYO,ridge,WHEAT,Rajasthan | Udaipur,Rajasthan,20,-0.06854483550194312
+LOYO,ridge,WHEAT,Uttar Pradesh | Allahabad,Uttar Pradesh,20,0.14649627718257244
+LOYO,ridge,WHEAT,Uttar Pradesh | Banda,Uttar Pradesh,20,0.16922682003625014
+LOYO,ridge,WHEAT,Uttar Pradesh | Chitrakoot,Uttar Pradesh,20,0.13819974842531024
+LOYO,ridge,WHEAT,Uttar Pradesh | Fatehpur,Uttar Pradesh,20,0.23391414129631033
+LOYO,ridge,WHEAT,Uttar Pradesh | Hamirpur,Uttar Pradesh,20,0.21336271122181832
+LOYO,ridge,WHEAT,Uttar Pradesh | Jalaun,Uttar Pradesh,20,0.1553224134516015
+LOYO,ridge,WHEAT,Uttar Pradesh | Jaunpur,Uttar Pradesh,20,0.16417847688303613
+LOYO,ridge,WHEAT,Uttar Pradesh | Jhansi,Uttar Pradesh,20,0.20892621820218074
+LOYO,ridge,WHEAT,Uttar Pradesh | Kanpur Dehat,Uttar Pradesh,20,0.17454105289248006
+LOYO,ridge,WHEAT,Uttar Pradesh | Kanpur Nagar,Uttar Pradesh,20,0.10874075655048172
+LOYO,ridge,WHEAT,Uttar Pradesh | Kushambi,Uttar Pradesh,20,0.23931543518821005
+LOYO,ridge,WHEAT,Uttar Pradesh | Lalitpur,Uttar Pradesh,20,0.25606856080874457
+LOYO,ridge,WHEAT,Uttar Pradesh | Mahoba,Uttar Pradesh,19,0.09728612638392621
+LOYO,ridge,WHEAT,Uttar Pradesh | Mirzpur,Uttar Pradesh,20,0.10063242832929309
+LOYO,ridge,WHEAT,Uttar Pradesh | Rae - Bareily,Uttar Pradesh,20,0.2109208969401873
+LOYO,ridge,WHEAT,Uttar Pradesh | Sonbhadra,Uttar Pradesh,20,0.0803688324526394
+LOYO,ridge,WHEAT,West Bengal | Birbhum,West Bengal,20,0.09745679786074611
+LOYO,ridge,WHEAT,West Bengal | Murshidabad,West Bengal,18,0.025550652771994253
+NESTED,gbm,CHICKPEA,Bihar | Aurangabad,Bihar,20,0.17597906965046914
+NESTED,gbm,CHICKPEA,Bihar | Patna,Bihar,20,0.052708824856274435
+NESTED,gbm,CHICKPEA,Chhattisgarh | Durg,Chhattisgarh,20,-0.15932359859543457
+NESTED,gbm,CHICKPEA,Chhattisgarh | Rajnandgaon,Chhattisgarh,17,-0.2904248225332946
+NESTED,gbm,CHICKPEA,Gujarat | Ahmedabad,Gujarat,18,0.1122494651229889
+NESTED,gbm,CHICKPEA,Gujarat | Jamnagar,Gujarat,14,0.04805654395008208
+NESTED,gbm,CHICKPEA,Gujarat | Junagadh,Gujarat,14,-0.02951094251543887
+NESTED,gbm,CHICKPEA,Gujarat | Surendranagar,Gujarat,18,0.17679801986494958
+NESTED,gbm,CHICKPEA,Haryana | Bhiwani,Haryana,20,-0.17566327249177854
+NESTED,gbm,CHICKPEA,Haryana | Hissar,Haryana,19,-0.14954187220976997
+NESTED,gbm,CHICKPEA,Haryana | Mahendragarh,Haryana,18,-0.02599943647539186
+NESTED,gbm,CHICKPEA,Haryana | Sirsa,Haryana,15,-0.26050377926599183
+NESTED,gbm,CHICKPEA,Karnataka | Bagalkote,Karnataka,20,0.09696882676347589
+NESTED,gbm,CHICKPEA,Karnataka | Belgaum,Karnataka,20,-0.05169326657369435
+NESTED,gbm,CHICKPEA,Karnataka | Bidar,Karnataka,20,0.0025775346416770685
+NESTED,gbm,CHICKPEA,Karnataka | Bijapur,Karnataka,20,-0.013291886772827164
+NESTED,gbm,CHICKPEA,Karnataka | Dharwad,Karnataka,19,0.05233489725119373
+NESTED,gbm,CHICKPEA,Karnataka | Gadag,Karnataka,20,0.059813917404582
+NESTED,gbm,CHICKPEA,Karnataka | Gulbarga,Karnataka,20,0.07337564993096587
+NESTED,gbm,CHICKPEA,Madhya Pradesh | Balaghat,Madhya Pradesh,19,-0.10670990207547562
+NESTED,gbm,CHICKPEA,Madhya Pradesh | Betul,Madhya Pradesh,20,0.09223392369893518
+NESTED,gbm,CHICKPEA,Madhya Pradesh | Bhind,Madhya Pradesh,18,0.04010882671842694
+NESTED,gbm,CHICKPEA,Madhya Pradesh | Bhopal,Madhya Pradesh,19,0.14292394456042265
+NESTED,gbm,CHICKPEA,Madhya Pradesh | Chhatarpur,Madhya Pradesh,20,-0.05547835005498899
+NESTED,gbm,CHICKPEA,Madhya Pradesh | Chhindwara,Madhya Pradesh,20,-0.0009299363383663563
+NESTED,gbm,CHICKPEA,Madhya Pradesh | Damoh,Madhya Pradesh,20,0.05096511294272366
+NESTED,gbm,CHICKPEA,Madhya Pradesh | Datia,Madhya Pradesh,19,0.0778634283587947
+NESTED,gbm,CHICKPEA,Madhya Pradesh | Dewas,Madhya Pradesh,20,-0.006730414245533924
+NESTED,gbm,CHICKPEA,Madhya Pradesh | Dhar,Madhya Pradesh,20,0.07814677738280379
+NESTED,gbm,CHICKPEA,Madhya Pradesh | Dindori,Madhya Pradesh,20,0.04539277376661725
+NESTED,gbm,CHICKPEA,Madhya Pradesh | Guna,Madhya Pradesh,20,0.044343773722289516
+NESTED,gbm,CHICKPEA,Madhya Pradesh | Gwalior,Madhya Pradesh,20,0.07176010498503894
+NESTED,gbm,CHICKPEA,Madhya Pradesh | Harda,Madhya Pradesh,20,0.06611379712125917
+NESTED,gbm,CHICKPEA,Madhya Pradesh | Hoshangabad,Madhya Pradesh,20,-0.28783116725074576
+NESTED,gbm,CHICKPEA,Madhya Pradesh | Indore,Madhya Pradesh,20,0.3794300967455637
+NESTED,gbm,CHICKPEA,Madhya Pradesh | Jabalpur,Madhya Pradesh,20,0.19714676365485193
+NESTED,gbm,CHICKPEA,Madhya Pradesh | Jhabua,Madhya Pradesh,19,-0.13267113109319023
+NESTED,gbm,CHICKPEA,Madhya Pradesh | Katni,Madhya Pradesh,20,0.08436030503195743
+NESTED,gbm,CHICKPEA,Madhya Pradesh | Khandwa,Madhya Pradesh,20,0.01735251538804537
+NESTED,gbm,CHICKPEA,Madhya Pradesh | Khargone,Madhya Pradesh,18,-0.018322163179725855
+NESTED,gbm,CHICKPEA,Madhya Pradesh | Mandla,Madhya Pradesh,15,0.16408770991632307
+NESTED,gbm,CHICKPEA,Madhya Pradesh | Mandsaur,Madhya Pradesh,20,0.09304160132154199
+NESTED,gbm,CHICKPEA,Madhya Pradesh | Morena,Madhya Pradesh,17,-0.11712672087414701
+NESTED,gbm,CHICKPEA,Madhya Pradesh | Narsinghpur,Madhya Pradesh,20,0.21850053007183404
+NESTED,gbm,CHICKPEA,Madhya Pradesh | Neemuch,Madhya Pradesh,20,0.1125509362937886
+NESTED,gbm,CHICKPEA,Madhya Pradesh | Panna,Madhya Pradesh,20,0.07855421426243879
+NESTED,gbm,CHICKPEA,Madhya Pradesh | Raisen,Madhya Pradesh,20,0.02721758522579131
+NESTED,gbm,CHICKPEA,Madhya Pradesh | Rajgarh,Madhya Pradesh,20,0.12386475579390156
+NESTED,gbm,CHICKPEA,Madhya Pradesh | Ratlam,Madhya Pradesh,20,0.19906155488231123
+NESTED,gbm,CHICKPEA,Madhya Pradesh | Rewa,Madhya Pradesh,20,0.09685784183724742
+NESTED,gbm,CHICKPEA,Madhya Pradesh | Sagar,Madhya Pradesh,20,0.11860914405518432
+NESTED,gbm,CHICKPEA,Madhya Pradesh | Satna,Madhya Pradesh,20,-0.05583177033887325
+NESTED,gbm,CHICKPEA,Madhya Pradesh | Sehore,Madhya Pradesh,20,0.47638908441368194
+NESTED,gbm,CHICKPEA,Madhya Pradesh | Seoni,Madhya Pradesh,20,-0.10442951447843543
+NESTED,gbm,CHICKPEA,Madhya Pradesh | Shajapur,Madhya Pradesh,20,0.07375397301562843
+NESTED,gbm,CHICKPEA,Madhya Pradesh | Shivpuri,Madhya Pradesh,20,0.007954940567928297
+NESTED,gbm,CHICKPEA,Madhya Pradesh | Sidhi,Madhya Pradesh,20,0.037269704155324046
+NESTED,gbm,CHICKPEA,Madhya Pradesh | Tikamgarh,Madhya Pradesh,20,0.07668832615762722
+NESTED,gbm,CHICKPEA,Madhya Pradesh | Ujjain,Madhya Pradesh,20,0.06695708131498872
+NESTED,gbm,CHICKPEA,Madhya Pradesh | Vidisha,Madhya Pradesh,20,0.22648780546516917
+NESTED,gbm,CHICKPEA,Maharashtra | Ahmednagar,Maharashtra,20,0.3253893157915066
+NESTED,gbm,CHICKPEA,Maharashtra | Akola,Maharashtra,20,-0.035386294489061984
+NESTED,gbm,CHICKPEA,Maharashtra | Amarawati,Maharashtra,20,-0.03396419148018527
+NESTED,gbm,CHICKPEA,Maharashtra | Aurangabad,Maharashtra,20,0.09249470479581094
+NESTED,gbm,CHICKPEA,Maharashtra | Bhandara,Maharashtra,15,-0.08957296081316371
+NESTED,gbm,CHICKPEA,Maharashtra | Bid,Maharashtra,20,0.5223055505820624
+NESTED,gbm,CHICKPEA,Maharashtra | Buldhana,Maharashtra,20,0.20947210053883522
+NESTED,gbm,CHICKPEA,Maharashtra | Chandrapur,Maharashtra,20,-0.055193613063922696
+NESTED,gbm,CHICKPEA,Maharashtra | Dhule,Maharashtra,20,-0.07189606141905035
+NESTED,gbm,CHICKPEA,Maharashtra | Hingoli,Maharashtra,20,0.08956482752771447
+NESTED,gbm,CHICKPEA,Maharashtra | Jalgaon,Maharashtra,20,0.43676352399376867
+NESTED,gbm,CHICKPEA,Maharashtra | Jalna,Maharashtra,20,0.09703847172320453
+NESTED,gbm,CHICKPEA,Maharashtra | Kolhapur,Maharashtra,18,-0.25909478492312843
+NESTED,gbm,CHICKPEA,Maharashtra | Latur,Maharashtra,20,0.18522330252534205
+NESTED,gbm,CHICKPEA,Maharashtra | Nagpur,Maharashtra,20,0.10786924545373576
+NESTED,gbm,CHICKPEA,Maharashtra | Nanded,Maharashtra,20,0.06687394628848403
+NESTED,gbm,CHICKPEA,Maharashtra | Nandurbar,Maharashtra,20,-0.08091286101490593
+NESTED,gbm,CHICKPEA,Maharashtra | Nasik,Maharashtra,20,0.5705549315653081
+NESTED,gbm,CHICKPEA,Maharashtra | Osmanabad,Maharashtra,20,0.12305662431201991
+NESTED,gbm,CHICKPEA,Maharashtra | Parbhani,Maharashtra,20,0.18465976276682736
+NESTED,gbm,CHICKPEA,Maharashtra | Pune,Maharashtra,20,0.5626033994472875
+NESTED,gbm,CHICKPEA,Maharashtra | Sangli,Maharashtra,20,0.7660465149828568
+NESTED,gbm,CHICKPEA,Maharashtra | Satara,Maharashtra,20,0.34545197187354615
+NESTED,gbm,CHICKPEA,Maharashtra | Solapur,Maharashtra,20,0.11286884697397712
+NESTED,gbm,CHICKPEA,Maharashtra | Wardha,Maharashtra,20,0.07667682507760591
+NESTED,gbm,CHICKPEA,Maharashtra | Washim,Maharashtra,20,0.08170038390549056
+NESTED,gbm,CHICKPEA,Maharashtra | Yeotmal,Maharashtra,20,0.13695282975288042
+NESTED,gbm,CHICKPEA,Rajasthan | Ajmer,Rajasthan,17,0.3399041806973889
+NESTED,gbm,CHICKPEA,Rajasthan | Alwar,Rajasthan,20,0.2252372619953123
+NESTED,gbm,CHICKPEA,Rajasthan | Banswara,Rajasthan,20,0.009595036400040703
+NESTED,gbm,CHICKPEA,Rajasthan | Baran,Rajasthan,14,0.3155043272748235
+NESTED,gbm,CHICKPEA,Rajasthan | Bhilwara,Rajasthan,18,0.5709331996104916
+NESTED,gbm,CHICKPEA,Rajasthan | Bikaner,Rajasthan,20,-0.3412763380629388
+NESTED,gbm,CHICKPEA,Rajasthan | Bundi,Rajasthan,15,0.4132889560303206
+NESTED,gbm,CHICKPEA,Rajasthan | Chittorgarh,Rajasthan,18,0.13899539720560045
+NESTED,gbm,CHICKPEA,Rajasthan | Churu,Rajasthan,18,0.00011056710818835132
+NESTED,gbm,CHICKPEA,Rajasthan | Dausa,Rajasthan,18,0.13666209592079728
+NESTED,gbm,CHICKPEA,Rajasthan | Dungarpur,Rajasthan,17,0.06941112008296663
+NESTED,gbm,CHICKPEA,Rajasthan | Ganganagar,Rajasthan,20,-0.05867254675907883
+NESTED,gbm,CHICKPEA,Rajasthan | Hanumangarh,Rajasthan,20,-0.2789066991680544
+NESTED,gbm,CHICKPEA,Rajasthan | Jaipur,Rajasthan,20,-0.026322728353673774
+NESTED,gbm,CHICKPEA,Rajasthan | Jhalawar,Rajasthan,20,0.2589885182849615
+NESTED,gbm,CHICKPEA,Rajasthan | Jhunjhunu,Rajasthan,20,0.17963932562261117
+NESTED,gbm,CHICKPEA,Rajasthan | Kota,Rajasthan,13,0.4746207146607212
+NESTED,gbm,CHICKPEA,Rajasthan | Nagaur,Rajasthan,20,0.17001742019374494
+NESTED,gbm,CHICKPEA,Rajasthan | Pali,Rajasthan,17,0.4078127207475095
+NESTED,gbm,CHICKPEA,Rajasthan | Sikar,Rajasthan,20,0.58432100662834
+NESTED,gbm,CHICKPEA,Rajasthan | Swami Madhopur,Rajasthan,18,0.3455842571284677
+NESTED,gbm,CHICKPEA,Rajasthan | Tonk,Rajasthan,19,0.5475183276818131
+NESTED,gbm,CHICKPEA,Rajasthan | Udaipur,Rajasthan,17,0.09110774332415254
+NESTED,gbm,CHICKPEA,Uttar Pradesh | Allahabad,Uttar Pradesh,20,-0.028955930044820947
+NESTED,gbm,CHICKPEA,Uttar Pradesh | Banda,Uttar Pradesh,19,-0.03983503045881833
+NESTED,gbm,CHICKPEA,Uttar Pradesh | Chitrakoot,Uttar Pradesh,20,-0.04562864186177288
+NESTED,gbm,CHICKPEA,Uttar Pradesh | Fatehpur,Uttar Pradesh,20,-0.003051448966978841
+NESTED,gbm,CHICKPEA,Uttar Pradesh | Hamirpur,Uttar Pradesh,20,-0.040105364768096584
+NESTED,gbm,CHICKPEA,Uttar Pradesh | Jalaun,Uttar Pradesh,20,-0.11928718277814164
+NESTED,gbm,CHICKPEA,Uttar Pradesh | Jaunpur,Uttar Pradesh,14,0.20726092232663837
+NESTED,gbm,CHICKPEA,Uttar Pradesh | Jhansi,Uttar Pradesh,20,0.07714602060402259
+NESTED,gbm,CHICKPEA,Uttar Pradesh | Kanpur Dehat,Uttar Pradesh,20,-0.0934798349466249
+NESTED,gbm,CHICKPEA,Uttar Pradesh | Kanpur Nagar,Uttar Pradesh,20,0.08393997143271949
+NESTED,gbm,CHICKPEA,Uttar Pradesh | Kushambi,Uttar Pradesh,19,-0.10382445329944102
+NESTED,gbm,CHICKPEA,Uttar Pradesh | Lalitpur,Uttar Pradesh,19,-0.05221535332117445
+NESTED,gbm,CHICKPEA,Uttar Pradesh | Mahoba,Uttar Pradesh,20,0.007756625398145322
+NESTED,gbm,CHICKPEA,Uttar Pradesh | Mirzpur,Uttar Pradesh,20,0.16675287054427831
+NESTED,gbm,CHICKPEA,Uttar Pradesh | Rae - Bareily,Uttar Pradesh,18,0.06143714893692085
+NESTED,gbm,CHICKPEA,Uttar Pradesh | Sonbhadra,Uttar Pradesh,20,0.23205291640218045
+NESTED,gbm,CHICKPEA,West Bengal | Birbhum,West Bengal,20,0.25301587916633184
+NESTED,gbm,CHICKPEA,West Bengal | Murshidabad,West Bengal,17,0.07062380441122174
+NESTED,gbm,WHEAT,Bihar | Aurangabad,Bihar,20,-0.06901843227860907
+NESTED,gbm,WHEAT,Bihar | Patna,Bihar,20,0.0791950916104542
+NESTED,gbm,WHEAT,Chhattisgarh | Durg,Chhattisgarh,20,0.2212261285544084
+NESTED,gbm,WHEAT,Chhattisgarh | Rajnandgaon,Chhattisgarh,20,-0.029996602242830406
+NESTED,gbm,WHEAT,Gujarat | Ahmedabad,Gujarat,20,0.014280653657914127
+NESTED,gbm,WHEAT,Gujarat | Jamnagar,Gujarat,14,0.06908741904740427
+NESTED,gbm,WHEAT,Gujarat | Junagadh,Gujarat,20,0.20041602720513274
+NESTED,gbm,WHEAT,Gujarat | Panchmahal,Gujarat,19,0.14385324972389127
+NESTED,gbm,WHEAT,Gujarat | Surendranagar,Gujarat,20,-0.10975087837088955
+NESTED,gbm,WHEAT,Haryana | Bhiwani,Haryana,20,-0.5036246016853836
+NESTED,gbm,WHEAT,Haryana | Hissar,Haryana,20,-0.5024780344595168
+NESTED,gbm,WHEAT,Haryana | Mahendragarh,Haryana,20,0.414700852251613
+NESTED,gbm,WHEAT,Haryana | Sirsa,Haryana,20,-0.3070739008099432
+NESTED,gbm,WHEAT,Karnataka | Bagalkote,Karnataka,19,0.13634119593429
+NESTED,gbm,WHEAT,Karnataka | Belgaum,Karnataka,20,-0.031723565129261604
+NESTED,gbm,WHEAT,Karnataka | Bidar,Karnataka,15,0.06622404016697059
+NESTED,gbm,WHEAT,Karnataka | Bijapur,Karnataka,19,0.013389692961352485
+NESTED,gbm,WHEAT,Karnataka | Dharwad,Karnataka,20,0.10315805364020422
+NESTED,gbm,WHEAT,Karnataka | Gadag,Karnataka,19,0.0504741462438805
+NESTED,gbm,WHEAT,Karnataka | Gulbarga,Karnataka,19,0.0391717398401492
+NESTED,gbm,WHEAT,Madhya Pradesh | Balaghat,Madhya Pradesh,20,0.05062509306966288
+NESTED,gbm,WHEAT,Madhya Pradesh | Betul,Madhya Pradesh,20,-0.039579908271103754
+NESTED,gbm,WHEAT,Madhya Pradesh | Bhind,Madhya Pradesh,20,-0.07232638903096085
+NESTED,gbm,WHEAT,Madhya Pradesh | Bhopal,Madhya Pradesh,20,-0.18266016789177728
+NESTED,gbm,WHEAT,Madhya Pradesh | Chhatarpur,Madhya Pradesh,20,-0.14827633570810875
+NESTED,gbm,WHEAT,Madhya Pradesh | Chhindwara,Madhya Pradesh,20,0.015774047130699815
+NESTED,gbm,WHEAT,Madhya Pradesh | Damoh,Madhya Pradesh,20,0.21585844049173344
+NESTED,gbm,WHEAT,Madhya Pradesh | Datia,Madhya Pradesh,20,-0.1677931937848224
+NESTED,gbm,WHEAT,Madhya Pradesh | Dewas,Madhya Pradesh,20,-0.013311013855955223
+NESTED,gbm,WHEAT,Madhya Pradesh | Dhar,Madhya Pradesh,20,0.2320745233569644
+NESTED,gbm,WHEAT,Madhya Pradesh | Dindori,Madhya Pradesh,20,-0.008814075367247605
+NESTED,gbm,WHEAT,Madhya Pradesh | Guna,Madhya Pradesh,20,-0.008771353453757312
+NESTED,gbm,WHEAT,Madhya Pradesh | Gwalior,Madhya Pradesh,20,0.09843480791806505
+NESTED,gbm,WHEAT,Madhya Pradesh | Harda,Madhya Pradesh,20,-0.05405007219066087
+NESTED,gbm,WHEAT,Madhya Pradesh | Hoshangabad,Madhya Pradesh,20,-0.1768297829377097
+NESTED,gbm,WHEAT,Madhya Pradesh | Indore,Madhya Pradesh,20,-0.03343048295307305
+NESTED,gbm,WHEAT,Madhya Pradesh | Jabalpur,Madhya Pradesh,20,0.15055468144748446
+NESTED,gbm,WHEAT,Madhya Pradesh | Jhabua,Madhya Pradesh,19,0.09606128196372182
+NESTED,gbm,WHEAT,Madhya Pradesh | Katni,Madhya Pradesh,20,-0.008249789369903728
+NESTED,gbm,WHEAT,Madhya Pradesh | Khandwa,Madhya Pradesh,20,-0.11326894793228784
+NESTED,gbm,WHEAT,Madhya Pradesh | Khargone,Madhya Pradesh,20,0.022533147078424052
+NESTED,gbm,WHEAT,Madhya Pradesh | Mandla,Madhya Pradesh,20,0.056107987109330244
+NESTED,gbm,WHEAT,Madhya Pradesh | Mandsaur,Madhya Pradesh,20,0.1712904050389466
+NESTED,gbm,WHEAT,Madhya Pradesh | Morena,Madhya Pradesh,20,-0.1276085720866635
+NESTED,gbm,WHEAT,Madhya Pradesh | Narsinghpur,Madhya Pradesh,20,0.3558149950055934
+NESTED,gbm,WHEAT,Madhya Pradesh | Neemuch,Madhya Pradesh,20,-0.04019402826234958
+NESTED,gbm,WHEAT,Madhya Pradesh | Panna,Madhya Pradesh,20,-0.0129310910549934
+NESTED,gbm,WHEAT,Madhya Pradesh | Raisen,Madhya Pradesh,20,0.025419651229781987
+NESTED,gbm,WHEAT,Madhya Pradesh | Rajgarh,Madhya Pradesh,20,-0.06848496874432107
+NESTED,gbm,WHEAT,Madhya Pradesh | Ratlam,Madhya Pradesh,20,0.3438465547382389
+NESTED,gbm,WHEAT,Madhya Pradesh | Rewa,Madhya Pradesh,20,-0.061260856303695724
+NESTED,gbm,WHEAT,Madhya Pradesh | Sagar,Madhya Pradesh,20,0.02719542253010868
+NESTED,gbm,WHEAT,Madhya Pradesh | Satna,Madhya Pradesh,20,-0.12582664886319364
+NESTED,gbm,WHEAT,Madhya Pradesh | Sehore,Madhya Pradesh,20,-0.10424406165472765
+NESTED,gbm,WHEAT,Madhya Pradesh | Seoni,Madhya Pradesh,20,-0.02572407090359703
+NESTED,gbm,WHEAT,Madhya Pradesh | Shajapur,Madhya Pradesh,20,0.22763521509935034
+NESTED,gbm,WHEAT,Madhya Pradesh | Shivpuri,Madhya Pradesh,20,-0.12793663752703244
+NESTED,gbm,WHEAT,Madhya Pradesh | Sidhi,Madhya Pradesh,20,-0.052256917124488975
+NESTED,gbm,WHEAT,Madhya Pradesh | Tikamgarh,Madhya Pradesh,20,-0.036695160358589204
+NESTED,gbm,WHEAT,Madhya Pradesh | Ujjain,Madhya Pradesh,20,0.09788089481165148
+NESTED,gbm,WHEAT,Madhya Pradesh | Vidisha,Madhya Pradesh,20,0.010199893340560807
+NESTED,gbm,WHEAT,Maharashtra | Ahmednagar,Maharashtra,20,-0.05581098577261329
+NESTED,gbm,WHEAT,Maharashtra | Akola,Maharashtra,19,0.06552064076667695
+NESTED,gbm,WHEAT,Maharashtra | Amarawati,Maharashtra,20,-0.049630601641205196
+NESTED,gbm,WHEAT,Maharashtra | Aurangabad,Maharashtra,20,0.013734822249246478
+NESTED,gbm,WHEAT,Maharashtra | Bhandara,Maharashtra,20,-0.13737591145318104
+NESTED,gbm,WHEAT,Maharashtra | Bid,Maharashtra,20,-0.011819778709713156
+NESTED,gbm,WHEAT,Maharashtra | Buldhana,Maharashtra,20,-0.03049633353148919
+NESTED,gbm,WHEAT,Maharashtra | Chandrapur,Maharashtra,20,-0.053193626270700206
+NESTED,gbm,WHEAT,Maharashtra | Dhule,Maharashtra,20,0.04907019732390515
+NESTED,gbm,WHEAT,Maharashtra | Hingoli,Maharashtra,20,-0.026346212972722532
+NESTED,gbm,WHEAT,Maharashtra | Jalgaon,Maharashtra,20,0.07939241478097638
+NESTED,gbm,WHEAT,Maharashtra | Jalna,Maharashtra,19,0.05066185460290928
+NESTED,gbm,WHEAT,Maharashtra | Kolhapur,Maharashtra,15,0.15462869315485875
+NESTED,gbm,WHEAT,Maharashtra | Latur,Maharashtra,20,0.025441946757993165
+NESTED,gbm,WHEAT,Maharashtra | Nagpur,Maharashtra,20,-0.0863125704702797
+NESTED,gbm,WHEAT,Maharashtra | Nanded,Maharashtra,20,-0.0810040276204747
+NESTED,gbm,WHEAT,Maharashtra | Nandurbar,Maharashtra,20,-0.021422015948984154
+NESTED,gbm,WHEAT,Maharashtra | Nasik,Maharashtra,20,0.012898808370537257
+NESTED,gbm,WHEAT,Maharashtra | Osmanabad,Maharashtra,20,0.005870181972881102
+NESTED,gbm,WHEAT,Maharashtra | Parbhani,Maharashtra,20,0.01363876716931465
+NESTED,gbm,WHEAT,Maharashtra | Pune,Maharashtra,20,-0.04596160773967026
+NESTED,gbm,WHEAT,Maharashtra | Sangli,Maharashtra,20,-0.03081607703228865
+NESTED,gbm,WHEAT,Maharashtra | Satara,Maharashtra,20,0.03401180558052917
+NESTED,gbm,WHEAT,Maharashtra | Solapur,Maharashtra,20,0.026304817313749205
+NESTED,gbm,WHEAT,Maharashtra | Wardha,Maharashtra,20,-0.02270740731428877
+NESTED,gbm,WHEAT,Maharashtra | Washim,Maharashtra,19,0.04188776920964429
+NESTED,gbm,WHEAT,Maharashtra | Yeotmal,Maharashtra,20,0.10304806158466193
+NESTED,gbm,WHEAT,Rajasthan | Ajmer,Rajasthan,20,0.00907897870638283
+NESTED,gbm,WHEAT,Rajasthan | Alwar,Rajasthan,20,0.8672322015389483
+NESTED,gbm,WHEAT,Rajasthan | Banswara,Rajasthan,20,-0.054919714540690084
+NESTED,gbm,WHEAT,Rajasthan | Baran,Rajasthan,20,0.23318041730260056
+NESTED,gbm,WHEAT,Rajasthan | Bhilwara,Rajasthan,20,-0.012985805692861752
+NESTED,gbm,WHEAT,Rajasthan | Bikaner,Rajasthan,20,0.024248633958965243
+NESTED,gbm,WHEAT,Rajasthan | Bundi,Rajasthan,20,0.047590981573067785
+NESTED,gbm,WHEAT,Rajasthan | Chittorgarh,Rajasthan,20,0.06446376155976045
+NESTED,gbm,WHEAT,Rajasthan | Churu,Rajasthan,20,-0.07225493028654974
+NESTED,gbm,WHEAT,Rajasthan | Dausa,Rajasthan,20,0.009533756691433398
+NESTED,gbm,WHEAT,Rajasthan | Dungarpur,Rajasthan,20,0.1876641054131862
+NESTED,gbm,WHEAT,Rajasthan | Ganganagar,Rajasthan,20,0.5358028277116047
+NESTED,gbm,WHEAT,Rajasthan | Hanumangarh,Rajasthan,20,0.5290769217640892
+NESTED,gbm,WHEAT,Rajasthan | Jaipur,Rajasthan,20,0.03876619089291041
+NESTED,gbm,WHEAT,Rajasthan | Jhalawar,Rajasthan,20,0.03255071716315141
+NESTED,gbm,WHEAT,Rajasthan | Jhunjhunu,Rajasthan,20,-0.09831883579047072
+NESTED,gbm,WHEAT,Rajasthan | Kota,Rajasthan,20,0.017804456372680574
+NESTED,gbm,WHEAT,Rajasthan | Nagaur,Rajasthan,20,-0.08460062591790983
+NESTED,gbm,WHEAT,Rajasthan | Pali,Rajasthan,20,-0.1311364538043755
+NESTED,gbm,WHEAT,Rajasthan | Sikar,Rajasthan,20,0.032740997090743684
+NESTED,gbm,WHEAT,Rajasthan | Swami Madhopur,Rajasthan,20,0.02995495080674769
+NESTED,gbm,WHEAT,Rajasthan | Tonk,Rajasthan,20,0.038113448080237956
+NESTED,gbm,WHEAT,Rajasthan | Udaipur,Rajasthan,20,0.08209157089282657
+NESTED,gbm,WHEAT,Uttar Pradesh | Allahabad,Uttar Pradesh,20,-0.021909087822482052
+NESTED,gbm,WHEAT,Uttar Pradesh | Banda,Uttar Pradesh,20,-0.0472908213308175
+NESTED,gbm,WHEAT,Uttar Pradesh | Chitrakoot,Uttar Pradesh,20,0.03345610425003526
+NESTED,gbm,WHEAT,Uttar Pradesh | Fatehpur,Uttar Pradesh,20,0.03612711619499833
+NESTED,gbm,WHEAT,Uttar Pradesh | Hamirpur,Uttar Pradesh,20,-0.11574830005594598
+NESTED,gbm,WHEAT,Uttar Pradesh | Jalaun,Uttar Pradesh,20,-0.06030140345268519
+NESTED,gbm,WHEAT,Uttar Pradesh | Jaunpur,Uttar Pradesh,20,0.06441732699514191
+NESTED,gbm,WHEAT,Uttar Pradesh | Jhansi,Uttar Pradesh,20,-0.026751420987955053
+NESTED,gbm,WHEAT,Uttar Pradesh | Kanpur Dehat,Uttar Pradesh,20,0.021207611896324714
+NESTED,gbm,WHEAT,Uttar Pradesh | Kanpur Nagar,Uttar Pradesh,20,0.10188537469487416
+NESTED,gbm,WHEAT,Uttar Pradesh | Kushambi,Uttar Pradesh,20,0.03660465237074766
+NESTED,gbm,WHEAT,Uttar Pradesh | Lalitpur,Uttar Pradesh,20,-0.059502670569440294
+NESTED,gbm,WHEAT,Uttar Pradesh | Mahoba,Uttar Pradesh,19,-0.02696975374011109
+NESTED,gbm,WHEAT,Uttar Pradesh | Mirzpur,Uttar Pradesh,20,-0.011801074295703647
+NESTED,gbm,WHEAT,Uttar Pradesh | Rae - Bareily,Uttar Pradesh,20,-0.00612426027200115
+NESTED,gbm,WHEAT,Uttar Pradesh | Sonbhadra,Uttar Pradesh,20,0.07150092336699863
+NESTED,gbm,WHEAT,West Bengal | Birbhum,West Bengal,20,0.5618262347516614
+NESTED,gbm,WHEAT,West Bengal | Murshidabad,West Bengal,18,0.03846760396242869
+NESTED,ridge,CHICKPEA,Bihar | Aurangabad,Bihar,20,-0.12643779750525366
+NESTED,ridge,CHICKPEA,Bihar | Patna,Bihar,20,-0.11098934537553252
+NESTED,ridge,CHICKPEA,Chhattisgarh | Durg,Chhattisgarh,20,0.024904661655818484
+NESTED,ridge,CHICKPEA,Chhattisgarh | Rajnandgaon,Chhattisgarh,17,0.11887128461708328
+NESTED,ridge,CHICKPEA,Gujarat | Ahmedabad,Gujarat,18,0.13087753452707424
+NESTED,ridge,CHICKPEA,Gujarat | Jamnagar,Gujarat,14,0.07079654823888583
+NESTED,ridge,CHICKPEA,Gujarat | Junagadh,Gujarat,14,-0.12844592834375626
+NESTED,ridge,CHICKPEA,Gujarat | Surendranagar,Gujarat,18,0.1790426549487837
+NESTED,ridge,CHICKPEA,Haryana | Bhiwani,Haryana,20,-0.03481648261924755
+NESTED,ridge,CHICKPEA,Haryana | Hissar,Haryana,19,0.00547945167306381
+NESTED,ridge,CHICKPEA,Haryana | Mahendragarh,Haryana,18,0.016697541652467448
+NESTED,ridge,CHICKPEA,Haryana | Sirsa,Haryana,15,0.1351256424097662
+NESTED,ridge,CHICKPEA,Karnataka | Bagalkote,Karnataka,20,0.11502973132584014
+NESTED,ridge,CHICKPEA,Karnataka | Belgaum,Karnataka,20,0.007827317061268333
+NESTED,ridge,CHICKPEA,Karnataka | Bidar,Karnataka,20,0.19120215390607512
+NESTED,ridge,CHICKPEA,Karnataka | Bijapur,Karnataka,20,0.022087635938330838
+NESTED,ridge,CHICKPEA,Karnataka | Dharwad,Karnataka,19,0.15447357331420317
+NESTED,ridge,CHICKPEA,Karnataka | Gadag,Karnataka,20,0.06922586490207078
+NESTED,ridge,CHICKPEA,Karnataka | Gulbarga,Karnataka,20,0.057776978876219895
+NESTED,ridge,CHICKPEA,Madhya Pradesh | Balaghat,Madhya Pradesh,19,0.13697031183039027
+NESTED,ridge,CHICKPEA,Madhya Pradesh | Betul,Madhya Pradesh,20,0.07865340591987659
+NESTED,ridge,CHICKPEA,Madhya Pradesh | Bhind,Madhya Pradesh,18,0.0824964477571547
+NESTED,ridge,CHICKPEA,Madhya Pradesh | Bhopal,Madhya Pradesh,19,0.04853992424824076
+NESTED,ridge,CHICKPEA,Madhya Pradesh | Chhatarpur,Madhya Pradesh,20,0.2203677029289679
+NESTED,ridge,CHICKPEA,Madhya Pradesh | Chhindwara,Madhya Pradesh,20,-0.036182083077540464
+NESTED,ridge,CHICKPEA,Madhya Pradesh | Damoh,Madhya Pradesh,20,0.2048923591030442
+NESTED,ridge,CHICKPEA,Madhya Pradesh | Datia,Madhya Pradesh,19,0.13471747650344956
+NESTED,ridge,CHICKPEA,Madhya Pradesh | Dewas,Madhya Pradesh,20,-0.05455632650427223
+NESTED,ridge,CHICKPEA,Madhya Pradesh | Dhar,Madhya Pradesh,20,0.15189728677139178
+NESTED,ridge,CHICKPEA,Madhya Pradesh | Dindori,Madhya Pradesh,20,0.013390382434806452
+NESTED,ridge,CHICKPEA,Madhya Pradesh | Guna,Madhya Pradesh,20,-0.06165970839500605
+NESTED,ridge,CHICKPEA,Madhya Pradesh | Gwalior,Madhya Pradesh,20,0.25811978721680306
+NESTED,ridge,CHICKPEA,Madhya Pradesh | Harda,Madhya Pradesh,20,-0.08590676424072703
+NESTED,ridge,CHICKPEA,Madhya Pradesh | Hoshangabad,Madhya Pradesh,20,0.11168852889813856
+NESTED,ridge,CHICKPEA,Madhya Pradesh | Indore,Madhya Pradesh,20,0.045637744876052426
+NESTED,ridge,CHICKPEA,Madhya Pradesh | Jabalpur,Madhya Pradesh,20,0.1537429664053612
+NESTED,ridge,CHICKPEA,Madhya Pradesh | Jhabua,Madhya Pradesh,19,0.00957366431529896
+NESTED,ridge,CHICKPEA,Madhya Pradesh | Katni,Madhya Pradesh,20,-0.1624834218791591
+NESTED,ridge,CHICKPEA,Madhya Pradesh | Khandwa,Madhya Pradesh,20,-0.19627060755994027
+NESTED,ridge,CHICKPEA,Madhya Pradesh | Khargone,Madhya Pradesh,18,0.11907888964061288
+NESTED,ridge,CHICKPEA,Madhya Pradesh | Mandla,Madhya Pradesh,15,-0.013456664405400772
+NESTED,ridge,CHICKPEA,Madhya Pradesh | Mandsaur,Madhya Pradesh,20,-0.1212003756342682
+NESTED,ridge,CHICKPEA,Madhya Pradesh | Morena,Madhya Pradesh,17,-0.07347800677457071
+NESTED,ridge,CHICKPEA,Madhya Pradesh | Narsinghpur,Madhya Pradesh,20,0.39198431718458837
+NESTED,ridge,CHICKPEA,Madhya Pradesh | Neemuch,Madhya Pradesh,20,0.032127141744383025
+NESTED,ridge,CHICKPEA,Madhya Pradesh | Panna,Madhya Pradesh,20,0.4330626174889151
+NESTED,ridge,CHICKPEA,Madhya Pradesh | Raisen,Madhya Pradesh,20,0.005668939910242915
+NESTED,ridge,CHICKPEA,Madhya Pradesh | Rajgarh,Madhya Pradesh,20,0.058265402057251094
+NESTED,ridge,CHICKPEA,Madhya Pradesh | Ratlam,Madhya Pradesh,20,0.08322968848314809
+NESTED,ridge,CHICKPEA,Madhya Pradesh | Rewa,Madhya Pradesh,20,0.25559444684166793
+NESTED,ridge,CHICKPEA,Madhya Pradesh | Sagar,Madhya Pradesh,20,0.09347172792660836
+NESTED,ridge,CHICKPEA,Madhya Pradesh | Satna,Madhya Pradesh,20,0.10304786804655132
+NESTED,ridge,CHICKPEA,Madhya Pradesh | Sehore,Madhya Pradesh,20,-0.1985778448732253
+NESTED,ridge,CHICKPEA,Madhya Pradesh | Seoni,Madhya Pradesh,20,-0.20524886513316012
+NESTED,ridge,CHICKPEA,Madhya Pradesh | Shajapur,Madhya Pradesh,20,-0.04875266682834389
+NESTED,ridge,CHICKPEA,Madhya Pradesh | Shivpuri,Madhya Pradesh,20,0.28157828481081565
+NESTED,ridge,CHICKPEA,Madhya Pradesh | Sidhi,Madhya Pradesh,20,0.01574943652886952
+NESTED,ridge,CHICKPEA,Madhya Pradesh | Tikamgarh,Madhya Pradesh,20,0.23639154449882263
+NESTED,ridge,CHICKPEA,Madhya Pradesh | Ujjain,Madhya Pradesh,20,-0.018123078687731855
+NESTED,ridge,CHICKPEA,Madhya Pradesh | Vidisha,Madhya Pradesh,20,0.13164169452809252
+NESTED,ridge,CHICKPEA,Maharashtra | Ahmednagar,Maharashtra,20,0.18333476565134232
+NESTED,ridge,CHICKPEA,Maharashtra | Akola,Maharashtra,20,-0.025505172484394774
+NESTED,ridge,CHICKPEA,Maharashtra | Amarawati,Maharashtra,20,0.0010536550975152473
+NESTED,ridge,CHICKPEA,Maharashtra | Aurangabad,Maharashtra,20,0.08209396278355535
+NESTED,ridge,CHICKPEA,Maharashtra | Bhandara,Maharashtra,15,0.030673479280704154
+NESTED,ridge,CHICKPEA,Maharashtra | Bid,Maharashtra,20,0.10303849063791133
+NESTED,ridge,CHICKPEA,Maharashtra | Buldhana,Maharashtra,20,0.22442862936327415
+NESTED,ridge,CHICKPEA,Maharashtra | Chandrapur,Maharashtra,20,0.0008155456795695366
+NESTED,ridge,CHICKPEA,Maharashtra | Dhule,Maharashtra,20,0.11627918707731107
+NESTED,ridge,CHICKPEA,Maharashtra | Hingoli,Maharashtra,20,0.039168719755959806
+NESTED,ridge,CHICKPEA,Maharashtra | Jalgaon,Maharashtra,20,0.24262293628680412
+NESTED,ridge,CHICKPEA,Maharashtra | Jalna,Maharashtra,20,0.010548571443919932
+NESTED,ridge,CHICKPEA,Maharashtra | Kolhapur,Maharashtra,18,-1.0585919466923421
+NESTED,ridge,CHICKPEA,Maharashtra | Latur,Maharashtra,20,0.04390162042633902
+NESTED,ridge,CHICKPEA,Maharashtra | Nagpur,Maharashtra,20,0.26676900880690346
+NESTED,ridge,CHICKPEA,Maharashtra | Nanded,Maharashtra,20,0.24207073884322475
+NESTED,ridge,CHICKPEA,Maharashtra | Nandurbar,Maharashtra,20,0.34071326774200916
+NESTED,ridge,CHICKPEA,Maharashtra | Nasik,Maharashtra,20,0.30899880640592575
+NESTED,ridge,CHICKPEA,Maharashtra | Osmanabad,Maharashtra,20,0.005737695039244761
+NESTED,ridge,CHICKPEA,Maharashtra | Parbhani,Maharashtra,20,0.02617522163241835
+NESTED,ridge,CHICKPEA,Maharashtra | Pune,Maharashtra,20,0.3930869845907816
+NESTED,ridge,CHICKPEA,Maharashtra | Sangli,Maharashtra,20,-0.02532890159887911
+NESTED,ridge,CHICKPEA,Maharashtra | Satara,Maharashtra,20,-0.30927915733483285
+NESTED,ridge,CHICKPEA,Maharashtra | Solapur,Maharashtra,20,0.12555130610477516
+NESTED,ridge,CHICKPEA,Maharashtra | Wardha,Maharashtra,20,0.04180386299617765
+NESTED,ridge,CHICKPEA,Maharashtra | Washim,Maharashtra,20,0.18268966259276104
+NESTED,ridge,CHICKPEA,Maharashtra | Yeotmal,Maharashtra,20,0.3313603556198667
+NESTED,ridge,CHICKPEA,Rajasthan | Ajmer,Rajasthan,17,0.3180837059516037
+NESTED,ridge,CHICKPEA,Rajasthan | Alwar,Rajasthan,20,0.10763335051009566
+NESTED,ridge,CHICKPEA,Rajasthan | Banswara,Rajasthan,20,-0.3155028681534789
+NESTED,ridge,CHICKPEA,Rajasthan | Baran,Rajasthan,14,-0.122654436311961
+NESTED,ridge,CHICKPEA,Rajasthan | Bhilwara,Rajasthan,18,0.04108375563087001
+NESTED,ridge,CHICKPEA,Rajasthan | Bikaner,Rajasthan,20,-0.050702520484018
+NESTED,ridge,CHICKPEA,Rajasthan | Bundi,Rajasthan,15,0.15887259655268166
+NESTED,ridge,CHICKPEA,Rajasthan | Chittorgarh,Rajasthan,18,0.16873247268045702
+NESTED,ridge,CHICKPEA,Rajasthan | Churu,Rajasthan,18,0.0849784966086113
+NESTED,ridge,CHICKPEA,Rajasthan | Dausa,Rajasthan,18,0.21258133697281154
+NESTED,ridge,CHICKPEA,Rajasthan | Dungarpur,Rajasthan,17,-0.02897215050081651
+NESTED,ridge,CHICKPEA,Rajasthan | Ganganagar,Rajasthan,20,-0.03550231126728925
+NESTED,ridge,CHICKPEA,Rajasthan | Hanumangarh,Rajasthan,20,-0.15832409505713518
+NESTED,ridge,CHICKPEA,Rajasthan | Jaipur,Rajasthan,20,0.018457413449204194
+NESTED,ridge,CHICKPEA,Rajasthan | Jhalawar,Rajasthan,20,0.016091069023878097
+NESTED,ridge,CHICKPEA,Rajasthan | Jhunjhunu,Rajasthan,20,-0.18679731428277535
+NESTED,ridge,CHICKPEA,Rajasthan | Kota,Rajasthan,13,-0.49584168634850867
+NESTED,ridge,CHICKPEA,Rajasthan | Nagaur,Rajasthan,20,0.26019454481616633
+NESTED,ridge,CHICKPEA,Rajasthan | Pali,Rajasthan,17,0.037858650970657104
+NESTED,ridge,CHICKPEA,Rajasthan | Sikar,Rajasthan,20,0.010178672441742748
+NESTED,ridge,CHICKPEA,Rajasthan | Swami Madhopur,Rajasthan,18,-0.29980078161001794
+NESTED,ridge,CHICKPEA,Rajasthan | Tonk,Rajasthan,19,0.21148057074506504
+NESTED,ridge,CHICKPEA,Rajasthan | Udaipur,Rajasthan,17,-0.04564051789681202
+NESTED,ridge,CHICKPEA,Uttar Pradesh | Allahabad,Uttar Pradesh,20,0.06567333844097219
+NESTED,ridge,CHICKPEA,Uttar Pradesh | Banda,Uttar Pradesh,19,0.07727688560893817
+NESTED,ridge,CHICKPEA,Uttar Pradesh | Chitrakoot,Uttar Pradesh,20,0.10770501190488622
+NESTED,ridge,CHICKPEA,Uttar Pradesh | Fatehpur,Uttar Pradesh,20,0.13292571753631505
+NESTED,ridge,CHICKPEA,Uttar Pradesh | Hamirpur,Uttar Pradesh,20,0.10921351152417924
+NESTED,ridge,CHICKPEA,Uttar Pradesh | Jalaun,Uttar Pradesh,20,0.1928950181034372
+NESTED,ridge,CHICKPEA,Uttar Pradesh | Jaunpur,Uttar Pradesh,14,-0.013309106226220793
+NESTED,ridge,CHICKPEA,Uttar Pradesh | Jhansi,Uttar Pradesh,20,0.1691609800991014
+NESTED,ridge,CHICKPEA,Uttar Pradesh | Kanpur Dehat,Uttar Pradesh,20,0.18171103405501277
+NESTED,ridge,CHICKPEA,Uttar Pradesh | Kanpur Nagar,Uttar Pradesh,20,0.17423225974136006
+NESTED,ridge,CHICKPEA,Uttar Pradesh | Kushambi,Uttar Pradesh,19,0.11625427692570917
+NESTED,ridge,CHICKPEA,Uttar Pradesh | Lalitpur,Uttar Pradesh,19,0.14858012049245406
+NESTED,ridge,CHICKPEA,Uttar Pradesh | Mahoba,Uttar Pradesh,20,0.05836290166489052
+NESTED,ridge,CHICKPEA,Uttar Pradesh | Mirzpur,Uttar Pradesh,20,-0.10983687323851607
+NESTED,ridge,CHICKPEA,Uttar Pradesh | Rae - Bareily,Uttar Pradesh,18,0.13424131568937214
+NESTED,ridge,CHICKPEA,Uttar Pradesh | Sonbhadra,Uttar Pradesh,20,0.042303257796353654
+NESTED,ridge,CHICKPEA,West Bengal | Birbhum,West Bengal,20,-0.16993553743179796
+NESTED,ridge,CHICKPEA,West Bengal | Murshidabad,West Bengal,17,-0.07826478145549215
+NESTED,ridge,WHEAT,Bihar | Aurangabad,Bihar,20,0.019057950450725693
+NESTED,ridge,WHEAT,Bihar | Patna,Bihar,20,0.03189545869405508
+NESTED,ridge,WHEAT,Chhattisgarh | Durg,Chhattisgarh,20,0.03830525293517586
+NESTED,ridge,WHEAT,Chhattisgarh | Rajnandgaon,Chhattisgarh,20,0.03988939928960764
+NESTED,ridge,WHEAT,Gujarat | Ahmedabad,Gujarat,20,0.08838437195255763
+NESTED,ridge,WHEAT,Gujarat | Jamnagar,Gujarat,14,-0.033889942798168204
+NESTED,ridge,WHEAT,Gujarat | Junagadh,Gujarat,20,0.07532513822426407
+NESTED,ridge,WHEAT,Gujarat | Panchmahal,Gujarat,19,-0.05748629747222487
+NESTED,ridge,WHEAT,Gujarat | Surendranagar,Gujarat,20,-0.009641739930290043
+NESTED,ridge,WHEAT,Haryana | Bhiwani,Haryana,20,-0.14462803400690932
+NESTED,ridge,WHEAT,Haryana | Hissar,Haryana,20,0.1847922242345892
+NESTED,ridge,WHEAT,Haryana | Mahendragarh,Haryana,20,-0.07554225242771392
+NESTED,ridge,WHEAT,Haryana | Sirsa,Haryana,20,-0.016527476148468924
+NESTED,ridge,WHEAT,Karnataka | Bagalkote,Karnataka,19,0.005600658994629669
+NESTED,ridge,WHEAT,Karnataka | Belgaum,Karnataka,20,-0.026850572682776894
+NESTED,ridge,WHEAT,Karnataka | Bidar,Karnataka,15,0.03582587694563547
+NESTED,ridge,WHEAT,Karnataka | Bijapur,Karnataka,19,-0.013383359602731322
+NESTED,ridge,WHEAT,Karnataka | Dharwad,Karnataka,20,0.0569046216452523
+NESTED,ridge,WHEAT,Karnataka | Gadag,Karnataka,19,0.008494967300958538
+NESTED,ridge,WHEAT,Karnataka | Gulbarga,Karnataka,19,0.04429986739517361
+NESTED,ridge,WHEAT,Madhya Pradesh | Balaghat,Madhya Pradesh,20,0.09157308777535368
+NESTED,ridge,WHEAT,Madhya Pradesh | Betul,Madhya Pradesh,20,-0.019076854135744753
+NESTED,ridge,WHEAT,Madhya Pradesh | Bhind,Madhya Pradesh,20,-0.2290658717947485
+NESTED,ridge,WHEAT,Madhya Pradesh | Bhopal,Madhya Pradesh,20,-0.18492540567652763
+NESTED,ridge,WHEAT,Madhya Pradesh | Chhatarpur,Madhya Pradesh,20,-0.1977307771301344
+NESTED,ridge,WHEAT,Madhya Pradesh | Chhindwara,Madhya Pradesh,20,0.08008368402845933
+NESTED,ridge,WHEAT,Madhya Pradesh | Damoh,Madhya Pradesh,20,0.29830074544311735
+NESTED,ridge,WHEAT,Madhya Pradesh | Datia,Madhya Pradesh,20,-0.2140987599085289
+NESTED,ridge,WHEAT,Madhya Pradesh | Dewas,Madhya Pradesh,20,-0.05705702404169013
+NESTED,ridge,WHEAT,Madhya Pradesh | Dhar,Madhya Pradesh,20,0.20318382279888872
+NESTED,ridge,WHEAT,Madhya Pradesh | Dindori,Madhya Pradesh,20,-0.0439868602244557
+NESTED,ridge,WHEAT,Madhya Pradesh | Guna,Madhya Pradesh,20,-0.2149246477201119
+NESTED,ridge,WHEAT,Madhya Pradesh | Gwalior,Madhya Pradesh,20,-0.04582967080201298
+NESTED,ridge,WHEAT,Madhya Pradesh | Harda,Madhya Pradesh,20,-0.0699198153463937
+NESTED,ridge,WHEAT,Madhya Pradesh | Hoshangabad,Madhya Pradesh,20,-0.14750162215835638
+NESTED,ridge,WHEAT,Madhya Pradesh | Indore,Madhya Pradesh,20,0.01419523371045481
+NESTED,ridge,WHEAT,Madhya Pradesh | Jabalpur,Madhya Pradesh,20,-0.18623251401445098
+NESTED,ridge,WHEAT,Madhya Pradesh | Jhabua,Madhya Pradesh,19,-0.004545461256308412
+NESTED,ridge,WHEAT,Madhya Pradesh | Katni,Madhya Pradesh,20,-0.1285988552528274
+NESTED,ridge,WHEAT,Madhya Pradesh | Khandwa,Madhya Pradesh,20,0.041617935652671814
+NESTED,ridge,WHEAT,Madhya Pradesh | Khargone,Madhya Pradesh,20,0.22784333205844687
+NESTED,ridge,WHEAT,Madhya Pradesh | Mandla,Madhya Pradesh,20,-0.04357881363047671
+NESTED,ridge,WHEAT,Madhya Pradesh | Mandsaur,Madhya Pradesh,20,-0.12653135996631448
+NESTED,ridge,WHEAT,Madhya Pradesh | Morena,Madhya Pradesh,20,-0.16095977214239668
+NESTED,ridge,WHEAT,Madhya Pradesh | Narsinghpur,Madhya Pradesh,20,0.2622996531415695
+NESTED,ridge,WHEAT,Madhya Pradesh | Neemuch,Madhya Pradesh,20,-0.33360008275134145
+NESTED,ridge,WHEAT,Madhya Pradesh | Panna,Madhya Pradesh,20,0.10295341193850954
+NESTED,ridge,WHEAT,Madhya Pradesh | Raisen,Madhya Pradesh,20,-0.11429760219906118
+NESTED,ridge,WHEAT,Madhya Pradesh | Rajgarh,Madhya Pradesh,20,-0.06677275672755216
+NESTED,ridge,WHEAT,Madhya Pradesh | Ratlam,Madhya Pradesh,20,0.41712221314603715
+NESTED,ridge,WHEAT,Madhya Pradesh | Rewa,Madhya Pradesh,20,-0.21199558807732
+NESTED,ridge,WHEAT,Madhya Pradesh | Sagar,Madhya Pradesh,20,-0.12138667122257364
+NESTED,ridge,WHEAT,Madhya Pradesh | Satna,Madhya Pradesh,20,-0.2155096328767686
+NESTED,ridge,WHEAT,Madhya Pradesh | Sehore,Madhya Pradesh,20,-0.14376669990336005
+NESTED,ridge,WHEAT,Madhya Pradesh | Seoni,Madhya Pradesh,20,-0.14266637968024481
+NESTED,ridge,WHEAT,Madhya Pradesh | Shajapur,Madhya Pradesh,20,0.11773375710400272
+NESTED,ridge,WHEAT,Madhya Pradesh | Shivpuri,Madhya Pradesh,20,-0.08283381124302978
+NESTED,ridge,WHEAT,Madhya Pradesh | Sidhi,Madhya Pradesh,20,-0.14279987470590597
+NESTED,ridge,WHEAT,Madhya Pradesh | Tikamgarh,Madhya Pradesh,20,0.023448671762670913
+NESTED,ridge,WHEAT,Madhya Pradesh | Ujjain,Madhya Pradesh,20,-0.03892751835973273
+NESTED,ridge,WHEAT,Madhya Pradesh | Vidisha,Madhya Pradesh,20,-0.014975513158961744
+NESTED,ridge,WHEAT,Maharashtra | Ahmednagar,Maharashtra,20,0.09614322102632289
+NESTED,ridge,WHEAT,Maharashtra | Akola,Maharashtra,19,0.15300457890252933
+NESTED,ridge,WHEAT,Maharashtra | Amarawati,Maharashtra,20,0.1617825420661096
+NESTED,ridge,WHEAT,Maharashtra | Aurangabad,Maharashtra,20,0.05658542749441573
+NESTED,ridge,WHEAT,Maharashtra | Bhandara,Maharashtra,20,0.07516756555280066
+NESTED,ridge,WHEAT,Maharashtra | Bid,Maharashtra,20,0.02652817634459728
+NESTED,ridge,WHEAT,Maharashtra | Buldhana,Maharashtra,20,0.12779000022218842
+NESTED,ridge,WHEAT,Maharashtra | Chandrapur,Maharashtra,20,0.020133488136014357
+NESTED,ridge,WHEAT,Maharashtra | Dhule,Maharashtra,20,0.2105889573647761
+NESTED,ridge,WHEAT,Maharashtra | Hingoli,Maharashtra,20,0.04705159047049405
+NESTED,ridge,WHEAT,Maharashtra | Jalgaon,Maharashtra,20,0.19400586872243242
+NESTED,ridge,WHEAT,Maharashtra | Jalna,Maharashtra,19,-0.003944899832794351
+NESTED,ridge,WHEAT,Maharashtra | Kolhapur,Maharashtra,15,-0.4516849877301089
+NESTED,ridge,WHEAT,Maharashtra | Latur,Maharashtra,20,0.020206381412761158
+NESTED,ridge,WHEAT,Maharashtra | Nagpur,Maharashtra,20,0.07914202593370695
+NESTED,ridge,WHEAT,Maharashtra | Nanded,Maharashtra,20,0.009467081112295113
+NESTED,ridge,WHEAT,Maharashtra | Nandurbar,Maharashtra,20,0.15221415656240697
+NESTED,ridge,WHEAT,Maharashtra | Nasik,Maharashtra,20,0.2099974822183407
+NESTED,ridge,WHEAT,Maharashtra | Osmanabad,Maharashtra,20,-0.0026303151984391256
+NESTED,ridge,WHEAT,Maharashtra | Parbhani,Maharashtra,20,0.016748314966997645
+NESTED,ridge,WHEAT,Maharashtra | Pune,Maharashtra,20,0.06602495139580646
+NESTED,ridge,WHEAT,Maharashtra | Sangli,Maharashtra,20,-0.2722135030143138
+NESTED,ridge,WHEAT,Maharashtra | Satara,Maharashtra,20,0.04681385431875562
+NESTED,ridge,WHEAT,Maharashtra | Solapur,Maharashtra,20,0.0185216457930741
+NESTED,ridge,WHEAT,Maharashtra | Wardha,Maharashtra,20,0.17900800203707287
+NESTED,ridge,WHEAT,Maharashtra | Washim,Maharashtra,19,0.06866281243698258
+NESTED,ridge,WHEAT,Maharashtra | Yeotmal,Maharashtra,20,0.1382313581140335
+NESTED,ridge,WHEAT,Rajasthan | Ajmer,Rajasthan,20,0.12152888509542077
+NESTED,ridge,WHEAT,Rajasthan | Alwar,Rajasthan,20,-0.002677649058592548
+NESTED,ridge,WHEAT,Rajasthan | Banswara,Rajasthan,20,-0.05440346818130208
+NESTED,ridge,WHEAT,Rajasthan | Baran,Rajasthan,20,-0.03878095322788396
+NESTED,ridge,WHEAT,Rajasthan | Bhilwara,Rajasthan,20,0.12421607928417829
+NESTED,ridge,WHEAT,Rajasthan | Bikaner,Rajasthan,20,-0.05702311403143816
+NESTED,ridge,WHEAT,Rajasthan | Bundi,Rajasthan,20,0.06454480345258183
+NESTED,ridge,WHEAT,Rajasthan | Chittorgarh,Rajasthan,20,0.03397853163130646
+NESTED,ridge,WHEAT,Rajasthan | Churu,Rajasthan,20,-0.01223376020769931
+NESTED,ridge,WHEAT,Rajasthan | Dausa,Rajasthan,20,-0.14610430123376872
+NESTED,ridge,WHEAT,Rajasthan | Dungarpur,Rajasthan,20,-0.05705964954026387
+NESTED,ridge,WHEAT,Rajasthan | Ganganagar,Rajasthan,20,-0.09370670474161413
+NESTED,ridge,WHEAT,Rajasthan | Hanumangarh,Rajasthan,20,0.09345545880046907
+NESTED,ridge,WHEAT,Rajasthan | Jaipur,Rajasthan,20,-0.0007508611296311979
+NESTED,ridge,WHEAT,Rajasthan | Jhalawar,Rajasthan,20,0.06982810812668065
+NESTED,ridge,WHEAT,Rajasthan | Jhunjhunu,Rajasthan,20,-0.2787878051710139
+NESTED,ridge,WHEAT,Rajasthan | Kota,Rajasthan,20,0.051158915383818164
+NESTED,ridge,WHEAT,Rajasthan | Nagaur,Rajasthan,20,0.05772860162461181
+NESTED,ridge,WHEAT,Rajasthan | Pali,Rajasthan,20,0.021489048159275093
+NESTED,ridge,WHEAT,Rajasthan | Sikar,Rajasthan,20,-0.07712076909913386
+NESTED,ridge,WHEAT,Rajasthan | Swami Madhopur,Rajasthan,20,0.02996060216052742
+NESTED,ridge,WHEAT,Rajasthan | Tonk,Rajasthan,20,0.060913799915946615
+NESTED,ridge,WHEAT,Rajasthan | Udaipur,Rajasthan,20,-0.06566147270169631
+NESTED,ridge,WHEAT,Uttar Pradesh | Allahabad,Uttar Pradesh,20,0.11512963863979077
+NESTED,ridge,WHEAT,Uttar Pradesh | Banda,Uttar Pradesh,20,0.10222690809055673
+NESTED,ridge,WHEAT,Uttar Pradesh | Chitrakoot,Uttar Pradesh,20,0.07575573906777427
+NESTED,ridge,WHEAT,Uttar Pradesh | Fatehpur,Uttar Pradesh,20,0.14724076753538443
+NESTED,ridge,WHEAT,Uttar Pradesh | Hamirpur,Uttar Pradesh,20,0.13147486116142157
+NESTED,ridge,WHEAT,Uttar Pradesh | Jalaun,Uttar Pradesh,20,0.07876589003016958
+NESTED,ridge,WHEAT,Uttar Pradesh | Jaunpur,Uttar Pradesh,20,0.13306853547310385
+NESTED,ridge,WHEAT,Uttar Pradesh | Jhansi,Uttar Pradesh,20,0.13851712959851686
+NESTED,ridge,WHEAT,Uttar Pradesh | Kanpur Dehat,Uttar Pradesh,20,0.10302112050672017
+NESTED,ridge,WHEAT,Uttar Pradesh | Kanpur Nagar,Uttar Pradesh,20,0.055396350836419334
+NESTED,ridge,WHEAT,Uttar Pradesh | Kushambi,Uttar Pradesh,20,0.16541492761819768
+NESTED,ridge,WHEAT,Uttar Pradesh | Lalitpur,Uttar Pradesh,20,0.1868986669090678
+NESTED,ridge,WHEAT,Uttar Pradesh | Mahoba,Uttar Pradesh,19,0.06040688066224432
+NESTED,ridge,WHEAT,Uttar Pradesh | Mirzpur,Uttar Pradesh,20,0.07786102160321956
+NESTED,ridge,WHEAT,Uttar Pradesh | Rae - Bareily,Uttar Pradesh,20,0.13073392145462992
+NESTED,ridge,WHEAT,Uttar Pradesh | Sonbhadra,Uttar Pradesh,20,0.0770226310283514
+NESTED,ridge,WHEAT,West Bengal | Birbhum,West Bengal,20,-0.017152051085370573
+NESTED,ridge,WHEAT,West Bengal | Murshidabad,West Bengal,18,-0.0161401487865742

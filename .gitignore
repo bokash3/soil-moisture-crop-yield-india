@@ -1,0 +1,10 @@
+__pycache__/
+.venv/
+.ee_project
+outputs/
+data/interim/era5/
+data/interim/modis/
+data/interim/modis_rabi/
+data/interim/smap/
+data/interim/district_polygons.json
+data/external/
